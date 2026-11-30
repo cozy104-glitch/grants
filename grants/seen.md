@@ -28,3 +28,16 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-11-30
+- 2026-11-30 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D) | 과기정통부·NIPA | 지원 후보(업력·지역·컨소시엄 요건 〔확인〕) | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284238&flag=rndList
+- 2026-11-30 | 2026-12-06 18:00 | 2026년 12월 KICXUP 서울 입주기업 모집 | 한국산업단지공단·씨엔티테크 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179852
+- 2026-11-30 | 예산 소진 시(목록 2026-12-31) | 서울 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울경제진흥원 | 지원 후보(중동 영향 수출 운송 건 보유 시) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-11-30 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대산학협력단(서울 AI 허브) | 제외: 2020-01 이후 설립 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-11-30 | 2026-12-18 18:00 | 포용금융 기획형 샌드박스 사업자 모집 | 금융위원회 | 제외: 지정 과제 금융회사 대상 | https://www.fsc.go.kr/no010101/88235
+- 2026-11-30 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-11-30 | 2026-11-30 18:00 | 2026 벤처브릿지 오픈이노베이션 1회차(AI, 미래 모빌리티) | 알파브라더스 | 제외: 아산시 소재·이전 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803
+- 2026-11-30 | 2026-12-10 | 2026 충청 스타트업 벤처포럼 3회차 파트너링 | 알파브라더스 | 제외: 네트워킹 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179889
+- 2026-11-30 | 2026-12-04 | 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 입주·이전 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-11-30 | 2026-12-08 | 2026년 2차 해외 온라인 플랫폼 판로지원 | 소상공인시장진흥공단 | 제외: 소상공인 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128092
+- 2026-11-30 | 2026-11-30~12-07 | K-문샷 정책연구과제 재공고(BCI·성과확산·태양전지 기획 등) | 과기정통부 | 제외: 정책연구 용역 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
