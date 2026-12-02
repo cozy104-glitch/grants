@@ -28,3 +28,20 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-02
+- 2026-12-02 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 | 인천광역시·인천테크노파크 | 지원 후보(충족 신산업 10년·인천 소재 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128218
+- 2026-12-02 | 예산 소진 시 | 2026년 인천 중소기업 연구조직 설립 지원사업 (메일) | 인천테크노파크 | 지원 후보(자격 〔확인〕) | 메일
+- 2026-12-02 | 2026-12-18 18:00 | '26년 기획형 혁신금융서비스(포용금융 샌드박스) 지정 신청 | 금융위원회·한국핀테크지원센터 | 업종 확인 필요(신청 주체 금융회사 한정 여부) | https://www.fsc.go.kr/no010101/88235
+- 2026-12-02 | 〔확인〕 | 2027년 조달청 우수제품 지정계획 | 조달청 | 업종 확인 필요(물품·SW 우수제품) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128194
+- 2026-12-02 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대학교산학협력단(서울 AI 허브) | 제외: 2020-01 이후 설립 기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-12-02 | 2026-12-14 18:00 | 2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 2023~2026 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-02 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 재공고(표준모델 AX R&D) | 과기정통부·NIPA | 제외: 대구 소재 주관 필수·바이오의료 제조 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977&ancmPrg=ancmIng
+- 2026-12-02 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 창업진흥원 | 제외: 주관기관(AC) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-02 | 2026-12-23 | 첨단산업 특화 AI 합성데이터 상용화 기술개발 수요조사 | 중소기업기술정보진흥원 | 제외: 수요조사·양자·우주항공 분야 | https://www.smtech.go.kr/front/ifg/no/notice01_detail.do?bitmSeq=557869
+- 2026-12-02 | 조기 마감 | 2026년 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울시·SBA | 제외: 11-27 조기 마감·실물 수출 물류 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-12-02 | 예산 소진 시 | 2026년 중소기업 정책자금 융자계획 변경 공고 | 중기부·중진공 | 제외: 홈플러스 피해기업 금리 변경 건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128114
+- 2026-12-02 | 예산 소진 시 | 송파구 2026년 중소기업 융자지원 계획 | 송파구청 | 제외: 송파구 소재 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128149
+- 2026-12-02 | 2027-01-31 | 2026년 인천 연구장비 공동활용 지원사업 연장 | 인천테크노파크 | 제외: 하드웨어 장비 사용료 지원 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128202
+- 2026-12-02 | 2026-12-25 | 충북 AX 수준진단·컨설팅 수요기업 모집 | 충북테크노파크 | 제외: 충북 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128206
+- 2026-12-02 | 〔확인〕 | 2026년 2차 전남광주 AI 유망기업 사업화 | 전남광주 | 제외: 전남광주 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
