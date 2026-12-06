@@ -28,3 +28,20 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-06
+- 2026-12-06 | 2026-12-09 18:00 | 국내 기업의 해외 진출 및 B2B 영업 전략 교육(링크드인+AI 활용) | 광진경제허브센터·스테이지나인 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179956
+- 2026-12-06 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보(업력 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128269
+- 2026-12-06 | 2026-12-17 17:00 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략(1:1 컨설팅 포함) | 서울창업허브 창동·오픈놀 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-06 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·바이오융합, 인천 거점 필수)·충족(신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-06 | 〔확인〕 | 2027년 조달청 우수제품 지정계획 | 조달청 | 업종 확인 필요(물품·SW) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128194
+- 2026-12-06 | 2026-12-14 18:00 | 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-06 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 휴머노이드 분야·대구 거점 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128249
+- 2026-12-06 | 예산 소진 시 | 인천 연구장비 공동활용 지원 연장 | 인천테크노파크 | 제외: 인천 소재 한정·장비 사용료 지원 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128202
+- 2026-12-06 | 2026-12-18 | 2027 서울영커리언스 인턴십 참여기업 모집 | 서울특별시 | 제외: 인력 지원·키워드 무관 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128214
+- 2026-12-06 | 2026-12-31 | 2027 Central Market H·E·B 입점 지원 | KOTRA 달라스무역관 | 제외: 소비재 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128212
+- 2026-12-06 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-06 | 2026-12-23 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 대학 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-06 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-06 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구사업 | 기후에너지환경부·KETEP | 제외: 에너지 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-06 | 2026-12-09 | 2026년 4차 전력정보화 및 정책지원사업(재생에너지) | 기후에너지환경부·한국에너지공단 | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128270
