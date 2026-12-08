@@ -28,3 +28,17 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-08
+- 2026-12-08 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128269
+- 2026-12-08 | 2026-12-18 15:00 | 2027년 서울영커리언스 인턴십 참여기업 모집 | 서울시·서울창조경제혁신센터 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179952
+- 2026-12-08 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성(신안보 분야) 참여기업 모집 | 중기부·중소기업기술정보진흥원 | 지원 후보(9대 분야 AI 해당·안보 적격성 〔확인〕) | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-08 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·인천 소재)·충족(신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11352
+- 2026-12-08 | 2026-12-28 17:00 | 인천스타트업파크 2027년 1차 신규 입주기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·본사 이전)·충족(신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11366
+- 2026-12-08 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 대구 소재·휴머노이드 제품 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128249
+- 2026-12-08 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규과제 통합공고 | 과기정통부 〔확인〕 | 제외: 전남광주 실증거점 한정 | https://www.iris.go.kr
+- 2026-12-08 | 예산 소진 시 | 인천 연구장비 공동활용 지원사업 모집 연장 | 인천테크노파크 | 제외: 연구장비 사용료 지원·사업 무관 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128202
+- 2026-12-08 | 2026-12-10 | 2027 과학기술xAI수학파운데이션모델개발 RFP 사전공고 | 과기정통부 〔확인〕 | 제외: 기초연구 | https://www.ntis.go.kr
+- 2026-12-08 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성(신약·디지털헬스·바이오소재) | 중기부·중소기업기술정보진흥원 | 제외: 바이오 분야 | https://www.smtech.go.kr
+- 2026-12-08 | 〔확인〕 | 초격차 스타트업 기술사업화·창업중심대학 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-08 | 〔확인〕 | 2027년 이노비즈 기업 대상 정부 인건비 지원사업 안내 (메일) | 노무법인 태영 | 제외: 민간 대행 홍보 메일 | 메일
