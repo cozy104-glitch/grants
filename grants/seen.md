@@ -28,3 +28,15 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-10
+- 2026-12-10 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성 참여기업 모집(신안보 AI 분야 등) | 중기부·중소기업기술정보진흥원 | 지원 후보(분야 적합성·성장률 요건 〔확인〕) | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1
+- 2026-12-10 | 2026-12-31 18:00 | 2027년 서울창업성장센터 운영사업 입주기업 모집 | 키스트이노베이션 | 지원 후보(업력 충족 〔확인〕 신산업 특례 적용 여부·서울 소재 요건) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969
+- 2026-12-10 | 〔확인〕 | 2026년 지역거점 AX 혁신 기술개발 사업 재공고(응용 제품 AX R&D) | 다부처·정보통신산업진흥원 | 업종 확인 필요(지정공모·지역 요건) | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 2027-01-04 14:00 | 2027년 사이버보안 데이터 확보·공급 지원사업 수행기관 모집 | KISA | 제외: 보안 데이터 수행기관·10개사 이상 컨소시엄 | https://www.kisa.or.kr/401/form?page=1&postSeq=3814
+- 2026-12-10 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 2027-01-05 | 2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-10 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-10 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-10 | 없음 | 新산업 창업지원·모태펀드 등 정책성펀드 면책 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88318
