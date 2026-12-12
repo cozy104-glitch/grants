@@ -28,3 +28,19 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-12
+- 2026-12-12 | 2026-12-31 | 2027년 일본 도쿄 K-IT·AI DX시장 전략진출 수출컨소시엄(IT Week Spring) 한국관 참가기업 모집 | 중기부·한국디지털컨버전스협회 | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128331
+- 2026-12-12 | 2027-01-05 23:59 | 2026 디캠프 배치 10기 모집 | 은행권청년창업재단 | 지원 후보(Pre-money 300억 원 미만 요건 〔확인〕) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979
+- 2026-12-12 | 〔확인〕 | 2027 SelectUSA Investment Summit 한국참관단 모집 (메일) | 주한미국대사관 상무부 | 지원 후보 | 메일
+- 2026-12-12 | 세부사업별 상이 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(세부 공고 대기) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128349
+- 2026-12-12 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 "신안보 분야" 참여기업 모집 | 중기부·TIPA | 업종 확인 필요·업력 〔확인〕 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-12 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규지원 대상과제 | 과기정통부·인공지능산업융합사업단 | 업종 확인 필요(도시·생활·모빌리티 AX 지정과제) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128296
+- 2026-12-12 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대 글로벌창업대학원 | 제외: 개인(미취업 청년) 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-12 | 2026-12-14 | 아태 AI 특화지구 올인원 AI 사업화지원 추가모집 | 광주정보문화산업진흥원 | 제외: 전남광주 사업장 보유 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128317
+- 2026-12-12 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 신약개발·디지털헬스 의료기기·바이오소재 | 중기부·TIPA | 제외: 제약바이오 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128288
+- 2026-12-12 | 2026-12-30 | 2026년 IoT가전 개발 및 데이터분석 수요기업 모집 | 한국전자정보통신산업진흥회 | 제외: IoT 가전 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128348
+- 2026-12-12 | 2026-12-20 | 2027년 해외공동물류센터 사업 | KOTRA | 제외: 상품 수출 물류 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128352
+- 2026-12-12 | 2027-06-02 | 2027년 ICT 학점연계 프로젝트 인턴십 | 정보통신기획평가원 | 제외: 대학생 인턴 인력 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128350
+- 2026-12-12 | 2026-12-28 | 2027년 국산양자컴퓨터 그랜드 제조 챌린지 | 과기정통부·한국연구재단 | 제외: 양자컴퓨팅 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128285
+- 2026-12-12 | 2027-01-05 | 2027년 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128292
