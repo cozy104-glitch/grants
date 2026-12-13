@@ -28,3 +28,18 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-13
+- 2026-12-13 | 〔확인〕 사업별 개별 공고 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(개별 모집공고 확인) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2027-01-06 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2027-01-06 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성 참여기업 모집(신안보·제약바이오·기후테크·K-소비재) | 중기부·TIPA·중진공 | 제외: 대상 분야 불일치 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-13 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 예비창업자·업력 1년 미만 개인 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-13 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터) | 숭실대학교산학협력단 | 제외: 개인 교육 과정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-13 | 2026-12-13 | 모두의 창업 재도전 프로그램 2회차(AI) | 관악중소벤처진흥원 | 제외: 재도전 창업자 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975
+- 2026-12-13 | 2026-12-15 | 창업보육센터·충북중기청 수출상담회 | 충북대학교 | 제외: 충북 지역 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179955
+- 2026-12-13 | 2026-12-16 | 극지 데이터 융합 스케일업 최종 데모데이 참관객 모집 | 콜즈다이나믹스 | 제외: 참관 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964
+- 2026-12-13 | 없음 | 전금업·온투업 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
+- 2026-12-13 | 2027-01-05 | 2027년도 농촌진흥청 농업과학기술 R&D 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-13 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-13 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 용역 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
