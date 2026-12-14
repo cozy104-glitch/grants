@@ -28,3 +28,17 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-14
+- 2026-12-14 | 2026-12-28 18:00 | 2027년 1월 KICXUP 서울 입주기업 모집 | 한국산업단지공단·씨엔티테크 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977
+- 2026-12-14 | 2027-01-05 23:59 | 2026 디캠프 배치 10기 모집 | 은행권청년창업재단 | 지원 후보(Pre-money 300억 원 미만 〔확인〕) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979
+- 2026-12-14 | 〔확인〕 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(사업별 공고 〔확인〕) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 2026-12-30 23:59 | KEA 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집 | 한국전자정보통신산업진흥회 | 제외: IoT 가전 제품 기업 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984
+- 2026-12-14 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 개인 대상 AI 실무교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-14 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터) | 숭실대학교산학협력단 | 제외: 개인 대상 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-14 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성(신안보·신약개발·디지털헬스 의료기기·바이오소재) | 중기부·중소기업기술정보진흥원 | 제외: 4개 분야 모두 사업 분야 불일치 | https://www.smtech.go.kr/front/ifg/no/notice02_list.do
+- 2026-12-14 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-14 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 용역 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-14 | 없음 | 전금업·온투업 등 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
