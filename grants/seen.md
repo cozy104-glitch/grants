@@ -28,3 +28,14 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-15
+- 2026-12-15 | 〔확인〕 개별공고별 상이 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(개별공고 확인) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-15 | 2027-01-07 | 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999
+- 2026-12-15 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 참가자 모집 | 국민대학교 | 제외: 개인(미취업 청년·예비창업자) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-15 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터 활용과정) | 숭실대학교 | 제외: 개인 교육 과정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-15 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-15 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-15 | 〔확인〕 | 소상공인 경영안정 바우처 지원사업 시행 수정 공고 | 중기부 | 제외: 소상공인 대상 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-15 | 2026-12-29 16:00 | 2027년 서울창업허브 스케일업센터 파트너스 2차 추가 모집 | 서울경제진흥원 | 제외: 투자기관(VC·AC) 대상 | https://www.sba.seoul.kr/Pages/CustomerCenter/NoticeDetail.aspx?id=c87f690d-99f7-f111-b404-d4f5ef4a1e33
+- 2026-12-15 | 없음 | 전금업·온투업 등 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
