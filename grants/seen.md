@@ -28,3 +28,36 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-16
+- 2026-12-16 | 2026-12-20 | 2027년 해외공동물류센터 사업 | 산업통상부·KOTRA | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128352
+- 2026-12-16 | 2026-12-31 | 2027년 일본 도쿄 K-IT·AI DX시장 전략진출 수출컨소시엄(IT Week Spring) 한국관 참가기업 모집 | 중기부·한국디지털컨버전스협회 | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128331
+- 2026-12-16 | 2026-12-31 | 2027년 서비스 BM 해외진출 지원사업 참가기업 모집 | 산업통상부·KOTRA | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128368
+- 2026-12-16 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규지원 대상과제 (등록 12-08) | 과기정통부·인공지능산업융합사업단 | 지원 후보(업력 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128296
+- 2026-12-16 | 세부사업별 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(세부사업별 판정) | https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073228
+- 2026-12-16 | 예산 소진 시 | 2026년 IP담보대출연계 지식재산평가지원사업 변경 공고 | 지식재산처·한국발명진흥회 | 지원 후보(특허 보유 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128343
+- 2026-12-16 | 2026-12-30 | 2026년 IoT가전 개발 및 데이터분석 수요기업 모집 | 산업통상부·KEA | 업종 확인 필요(IoT 가전) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128348
+- 2026-12-16 | 상시 | 2026년 하반기 KCA 중소기업기술마켓 인증기술·제품 모집 | 과기정통부·KCA | 업종 확인 필요(전파·방송·정보통신, KCA 거래기업) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128353
+- 2026-12-16 | 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업(수정 포함) | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-16 | 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-16 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 개인 대상 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-16 | 2027-01-07 | 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999
+- 2026-12-16 | 2026-12-17 | 2026년도 국제협력 분야 정책연구과제 공모 | 한국연구재단 | 제외: 정책연구 공모 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-16 | 2027-06-02 | 2027년 ICT 학점연계 프로젝트 인턴십 | 과기정통부·IITP | 제외: 인턴십 인력 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128350
+- 2026-12-16 | 2026-12-22 | 2027년 태국 방콕 지식재산·발명 전시회 참가모집 연장 | 지식재산처·한국발명진흥회 | 제외: 발명품 전시 행사 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128356
+- 2026-12-16 | 2027-02-26 | 중국 광저우 세라믹 공급망 수출컨소시엄 | 중기부 | 제외: 세라믹 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128332
+- 2026-12-16 | 2026-12-27 | 중국 상하이 프리미엄 소비재 수출컨소시엄 | 중기부·전북경제통상진흥원 | 제외: 소비재 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128396
+- 2026-12-16 | 2026-12-28 | 일본 치바 건설기계 수출컨소시엄(CSPI) | 중기부 | 제외: 건설기계 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128394
+- 2026-12-16 | 2026-12-28 | 태국 방콕 호레카 전시회 한국관 | 중기부 | 제외: 식품·조리기계 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128407
+- 2026-12-16 | 2026-12-22 | 독일 디지털헬스케어 전시회(DMEA) 수출컨소시엄 | 중기부 | 제외: 의료·헬스케어 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128339
+- 2026-12-16 | 2027-01-14 | 2027년 1차 국가신약개발사업 신규과제 | 보건복지부 | 제외: 바이오 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128404
+- 2026-12-16 | 2027-01-27 | 2027년 국산의료기기 임상평가 지원 | 〔확인〕 | 제외: 의료기기 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128375
+- 2026-12-16 | 2027-01-08 | 한국식품산업클러스터진흥원 공동기술개발 | 한국식품산업클러스터진흥원 | 제외: 식품 R&D | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128383
+- 2026-12-16 | 세부사업별 | 2027년 해양수산연구개발사업 신규과제 통합 공고 | 해양수산부 | 제외: 수산 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128371
+- 2026-12-16 | 12-16~12-31 | 지역 한정 공고(전북 바이오 바우처·강원 BIZ-UP·전북 수출물류비·경북 해외규격·울산 기술로드맵) | 각 지역 기관 | 제외: 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128388 외
+- 2026-12-16 | 2026-12-24 | 인천시·생기원 반도체 R&D 협력지원 | 인천시 | 제외: 반도체 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128311
+- 2026-12-16 | 예산 소진 시 | 소상공인 경영안정 바우처 지원사업 수정 공고 | 중기부·소진공 | 제외: 소상공인 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128398
+- 2026-12-16 | 2027-01-22 | 2027년 상반기 우수 상용품 시범사용 제안제품 | 〔확인〕 | 제외: 국방 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128328
+- 2026-12-16 | 2026-12-28 | 2027년 양자산업협력사업 시행계획 | 산업통상부 | 제외: 기관 대상 산업협력 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128397
+- 2026-12-16 | 예산 소진 시 | 2026년 해외자원개발 특별융자 | 산업통상부 | 제외: 자원개발 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128351
+- 2026-12-16 | 없음 | PG업 정산자금 보호 전자금융거래법 시행령 개정 외 2건 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88368
