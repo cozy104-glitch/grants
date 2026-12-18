@@ -414,3 +414,21 @@
 - 2026-12-17 | 2026-12-22·2027-01-04 | 전북 오픈이노베이션랩(독일 아헨대 공동R&D 기획·포스코 연계 밋업) | 전북테크노파크 | 제외: 전북 지역자율R&D 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128414
 - 2026-12-17 | 12-18~2027-02-05 | 업종 한정 공고 다수(INTERPETS·서울리빙디자인페어·보스턴 수산박람회·H-E-B 입점·스마트팜 수주·K-F&B·바이오헬스 수출부대비용·마을기업) | 각 기관 | 제외: 업종 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do
 
+
+## 2026-12-18
+- 2026-12-18 | 2026-12-22 17:00 | 2027 여름 미국 인턴십 프로그램 참여기업 모집 (메일) | 서울창조경제혁신센터 | 지원 후보(업력 요건 〔확인〕) | 메일
+- 2026-12-18 | 2026-12-31 18:00 | (상시) 한전KDN 서울본부 창업지원공간 KDN 이음밸리 입주기업 모집 | 한전KDN | 업종 확인 필요(금융·보험업 제외 조항)·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179976
+- 2026-12-18 | 2026-12-31 | 2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 | 인천테크노파크 AI혁신센터 | 업종 확인 필요(피지컬 AI 분야·인천 소재 요건 〔확인〕)·업력 〔확인〕 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11395
+- 2026-12-18 | 2026-12-30 18:00 | 동작구 청석창업지원센터 공유오피스 입주기업 모집 | 동작구청 | 제외: 센터로 사업장 이전 필수(업력 7년 이내 요건은 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997
+- 2026-12-18 | 2026-12-29 11:00 | 동국대학교 창업보육센터(서울) 신규 입주기업 모집 | 동국대학교창업기술본부 | 제외: 보육센터 입주 공고·키워드 무관(업력 7년 미만 요건은 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910
+- 2026-12-18 | 2026-12-21 23:59 | 서리풀 창업 모자이크 토크콘서트(투자·금융·경제) | 서초창업스테이션·(주)오픈놀 | 제외: 예비·창업 5년 미만 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987
+- 2026-12-18 | 2026-12-28 | 2027 야탑유스센터 청년성장지원 이룸 카페 초기창업팀 모집 | 야탑유스센터 | 제외: 카페 운영 초기창업팀 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991
+- 2026-12-18 | 2026-12-23 | 제12차 DDM 벤처스타트업 아카데미(사업계획서 작성 전략) | 광운대학교산학협력단 | 제외: 교육 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993
+- 2026-12-18 | 2027-01-14 | 2027년 모두의 창업 프로젝트 멘토기관 모집 | 중기부·창업진흥원 | 제외: 멘토기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006
+- 2026-12-18 | 〔확인〕 | 2026년 하반기 창업보육센터 신규 사업자 모집 | 중기부 | 제외: 보육센터 운영기관 대상 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-18 | 2027-01-18 16:00 | 2027년 지역 가상융합산업혁신센터 모집 공고(2건) | NIPA | 제외: 센터 운영 지자체·기관 대상 〔확인〕 | https://www.nipa.kr/home/2-2/17039
+- 2026-12-18 | 〔확인〕 | 2027 글로벌 콘텐츠실증 신규 협력파트너 모집 및 신규 실증과제 접수 | 인천테크노파크 | 제외: 콘텐츠 분야 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11404
+- 2026-12-18 | 〔확인〕 | 2027년 스마트 해양빌리지 수행기업 모집 | 인천테크노파크 | 제외: 해양 분야 수행기업 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11388
+- 2026-12-18 | 2026-12-21 | 2026 서울그린바이오허브 19차 입주기업 신규 모집 | (주)오픈놀 | 제외: 식품·그린바이오 분야 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965
+- 2026-12-18 | 〔확인〕 | 2026 민관협력 OI 지원 2차 전략과제 해결형(호반건설·무림P&P·HD현대삼호) (메일) | 서울창조경제혁신센터 | 제외: 과제 분야 불일치(건설·바이오소재·조선) | 메일
+- 2026-12-18 | 없음 | 금융위 보도자료 12-15~12-17(적극행정 시상·조사감리 조치·금융투자업규정 개정 등) | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101
