@@ -1,8 +1,4 @@
-# 정부과제 탐색 기록 (seen)
-
-용도: 정부과제 일일 탐색에서 이미 보고한 공고를 기록함. 다음 실행에서 중복 제외와 마감 임박 추출에 사용함.
-
-형식: 탐색일 | 마감일 | 공고명 | 주관기관 | 판정 | 링크
+비고: 2026-12-17 실행에서 이전 실행 브랜치(claude/happy-heisenberg-*)에 흩어진 기록을 통합함.
 
 ## 2026-11-24
 - 2026-11-24 | 2026-11-24 15:00 | 첨단 GPU 활용 지원 사업 베타서비스 참여자 모집 | 과기정통부·NIPA | 지원 후보 | https://www.nipa.kr/home/2-2/17006
@@ -28,3 +24,432 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+- 2026-11-24 | 2026-12-17 | 대구 AI 활용 청년 기술창업 지원사업(청년창업가 정주여건 지원) | 대구창조경제혁신센터 | 제외: 대구 지역·청년 창업기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000127965
+- 2026-11-24 | 2026-11-27 | [경기] KSURE 연계 수출보험 단체가입 지원 | 경기도 | 제외: 경기도 소재 기업 대상 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128054
+- 2026-11-24 | 2026-12-11 | 전북형 스마트 제조AI 시범공장 조성사업 | 전북테크노파크 | 제외: 전북 지역·제조 공장 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128041
+- 2026-11-24 | 2026-12-03 | [대전] 2026년 6차 해외규격인증 획득지원사업 | 대전일자리경제진흥원 | 제외: 대전 지역 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128042
+- 2026-11-24 | 2026-12-10 | [충북] 수출24(해외시장조사) 및 지사화 지원 | 충청북도기업진흥원 | 제외: 충북 지역 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128068
+- 2026-11-24 | 2026-11-27 | [세종] 오픈이노베이션 글로벌 기술검증 프로그램 | 세종창조경제혁신센터 | 제외: 세종 지역 기업 대상 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128080
+- 2026-11-24 | 2026-11-27 | 2027년 제조AX분야 산업기술R&D 과제기획 기술수요조사 | 산업통상부·기정원 | 제외: 수요조사(지원 공고 아님)·제조 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-11-24 | 2026-11-25 | K-문샷 반도체 미션 연구모델 기획 연구 재공고 | 과기정통부 | 제외: 정책연구 용역 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-11-24 | 2026-11-25 | 2026년 3차 장애인기업 국내·외 전시회참가 지원사업 | 중기부 | 제외: 장애인기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000127994
+- 2026-11-24 | 2026-12-01 | [ART-AI ACADEMY] AI 숏폼 워크숍 | 마포청년창업취업지원센터 나루 | 제외: 교육 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179849
+
+## 2026-11-25
+- 2026-11-25 | 2026-11-30 18:00 | 2026 벤처브릿지 오픈이노베이션 1회차(AI, 미래 모빌리티) | 알파브라더스·호서대 | 제외: 아산시 소재 또는 이전 조건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803
+- 2026-11-25 | 2026-12-08 | 2026년 2차 해외 온라인 플랫폼 판로지원 사업 | 중기부·소상공인시장진흥공단 | 제외: 소상공인 대상 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128092
+- 2026-11-25 | 2026-12-14 | 창원시 3차 의료기기 부품·모듈 국산화 및 기술개발 지원사업 연장 | 창원산업진흥원 | 제외: 의료기기 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128091
+- 2026-11-25 | 소진 시 | 2026 인천 중소기업 연구조직 설립 지원사업 (메일) | 인천테크노파크 | 제외: 연구조직 미설립 기업 대상·2026-02 기존 공고 | 메일
+
+## 2026-11-26
+- 2026-11-26 | 2026-12-31(예산 소진 시) | 2026년 중동상황 대응 수출위기 극복 물류지원금 추가모집 | 서울경제진흥원 | 업종 확인 필요(수출 물류 실적) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-11-26 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대학교산학협력단(서울 AI 허브) | 제외: 2020-01-01 이전 설립 법인 제외 조항 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-11-26 | 예산 소진 시 | 2026년 중소기업 정책자금 융자계획 변경 공고 | 중기부·중진공 | 제외: 계획 변경 공고 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128114
+- 2026-11-26 | 2026-11-30 | CES 2027 경상북도 글로벌 비즈니스 지원사업 | 경상북도경제진흥원 | 제외: 경북 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128117
+- 2026-11-26 | 2026-12-08 | 2026년 2차 해외 온라인 플랫폼 판로지원 사업 | 소상공인시장진흥공단 | 제외: 소상공인 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128092
+- 2026-11-26 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-11-26 | 2026-11-27 | 2027년도 제조AX분야 산업기술R&D사업 과제기획 기술수요조사 | 산업통상부 | 제외: 수요조사(지원사업 아님) | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+
+## 2026-11-27
+- 2026-11-27 | 2026-12-06 18:00 | 2026년 12월 KICXUP 서울 입주기업 모집 | 씨엔티테크·한국산업단지공단 | 지원 후보(업력 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179852
+- 2026-11-27 | 2026-12-11 18:00 | 2026년 서울창업센터 관악 하반기 입주기업 모집 | 서울창조경제혁신센터 | 지원 후보(충족 신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179878
+- 2026-11-27 | 예산 소진시(목록 2026-12-31) | 서울 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울경제진흥원 | 업종 확인 필요(수출 운송 실적) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-11-27 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대산학협력단(서울 AI 허브) | 제외: 2020-01 이후 설립 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-11-27 | 2026-12-18 18:00 | 포용금융 기획형 샌드박스 사업자 모집 | 금융위원회 | 제외: 온렌딩·외국인 카드·온투업 3개 분야 한정 | https://www.fsc.go.kr/no010101/88235
+- 2026-11-27 | 2026-11-27 | 세종 오픈이노베이션 글로벌 기술검증 프로그램 | 세종창조경제혁신센터 | 제외: 세종 소재 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128080
+- 2026-11-27 | 2026-12-04 | 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 소재 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-11-27 | 2026-11-30 18:00 | 2026 벤처브릿지 오픈이노베이션 1회차(AI) 연장 | 알파브라더스 | 제외: 아산시 소재·이전 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803
+- 2026-11-27 | 2026-12-11 | 경남 지역디지털기초체력지원 지역선도기업 사업화 | 경남테크노파크 | 제외: 경남 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128142
+- 2026-11-27 | 2026-11-30 | CES 2027 경상북도 글로벌 비즈니스 지원 | 경상북도경제진흥원 | 제외: 경북 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128117
+- 2026-11-27 | 2026-12-11 | 2026년 3차 포텐셜 씨드 경작형 프로그램 | 울산창조경제혁신센터 | 제외: 울산 지역 프로그램 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128084
+- 2026-11-27 | 2026-12-08 | 2026년 2차 해외 온라인 플랫폼 판로지원 | 소상공인시장진흥공단 | 제외: 소상공인 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128092
+- 2026-11-27 | 2026-12-24 | 2026년 1차 베트남 글로벌 로봇센터 구축 지원과제 | 한국로봇산업진흥원 | 제외: 로봇 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128140
+- 2026-11-27 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-11-27 | 2027-02-02 | 한-스페인 에너지국제공동연구 신규과제 | 한국에너지기술평가원 | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128143
+- 2026-11-27 | 없음 | AI 친화적 금융공공데이터 추가 개방 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88237
+- 2026-11-27 | 〔확인〕 | 2027 THE NEXT AI 참가기업 모집 (메일) | 제이엠페어 | 제외: 민간 유료 전시회 | 메일
+
+## 2026-11-28
+- 2026-11-28 | 2026-12-06 18:00 | 2026년 12월 KICXUP 서울 입주기업 모집 | 한국산업단지공단·씨엔티테크 | 지원 후보(업력 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179852
+- 2026-11-28 | 2026-12-18 18:00 | 포용금융 활성화를 위한 기획형 샌드박스 사업자 모집 | 금융위·핀테크지원센터 | 업종 확인 필요(금융회사·온투업 과제) | https://www.fsc.go.kr/no010101/88235
+- 2026-11-28 | 예산 소진 시 | 서울 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울경제진흥원 | 업종 확인 필요(수출 국제운송비) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-11-28 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대학교산학협력단 | 제외: 2020-01 이후 설립 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-11-28 | 2026-12-04 18:00 | 초기창업패키지 로켓십 IR 경진대회(4회차) | 씨엔티테크 | 제외: 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179841
+- 2026-11-28 | 2026-11-30 18:00 | 2026 벤처브릿지 오픈이노베이션 1회차(AI·모빌리티) | 알파브라더스 | 제외: 아산 소재·이전 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803
+- 2026-11-28 | 2026-12-11 | 2026년 3차 포텐셜씨드 경작형 프로그램 | 울산창조경제혁신센터 | 제외: 사업 개시 5년 이내 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860
+- 2026-11-28 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 주관기관 모집 | 창업진흥원 | 제외: 주관기관(운영기관) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-11-28 | 2026-12-04 | 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 입주·이전 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-11-28 | 2026-12-11 | 2027년 지역디지털기초체력지원 지역선도기업 사업화 | 경남테크노파크 | 제외: 경남 소재 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128142
+- 2026-11-28 | 예산 소진 시 | 2026년 중소기업 정책자금 융자계획 변경 공고 | 중기부·중진공 | 제외: 기존 공고 변경, 신규 모집 아님 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128114
+- 2026-11-28 | 예산 소진 시 | 구미시 2026년 매출채권보험료 지원사업 | 신용보증기금·구미시 | 제외: 구미시 소재 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128158
+- 2026-11-28 | 2026-11-30 | CES 2027 경상북도 글로벌 비즈니스 지원 | 경상북도경제진흥원 | 제외: 경북 사업장 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128117
+- 2026-11-28 | 2026-12-14 | 경기 남부권 4차 중소기업 개발생산판로 맞춤형 지원 | 경기도경제과학진흥원 | 제외: 경기 남부 소재 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128175
+- 2026-11-28 | 2026-12-31 | 창업도시 프로젝트 친환경·에너지 분야 기술지원 | 울산창조경제혁신센터 | 제외: 친환경·에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128137
+- 2026-11-28 | 2026-12-18 | 전북 10차 ILP 서비스 기술연결 수요기업 모집 | 전북테크노파크 | 제외: 전북 사업장 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128094
+
+## 2026-11-29
+- 2026-11-29 | 2026-12-13 | 2026년 제2차 공간정보 창업지원센터 입주기업 모집 | 한국국토정보공사 | 제외: 공간정보 분야 한정 〔확인〕 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905
+- 2026-11-29 | 2026-12-01 | [한양대학교] AI 창업 인사이트 특강 참가자 모집 | 한양대학교 | 제외: 교육 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179899
+- 2026-11-29 | 2026-12-02 | 2026년 시흥 R-AI-S-E 워케이션 참가자 모집 | 조슈아파트너스 | 제외: 민간 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904
+- 2026-11-29 | 2026-12-02 | 2026 첨단산업 스케일업 AX·PoC 지원 성과공유회 | 경기창조경제혁신센터 | 제외: 성과공유 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179854
+- 2026-11-29 | 2026-12-07 | 2027년 중국 광저우 국제치과전시회(DSC 2027) 수출컨소시엄 참가기업 모집 | 중기부·중소기업중앙회 | 제외: 치과 업종 전시회 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128171
+- 2026-11-29 | 2026-12-06 | [전북] 김제시 2026년 2차 수출사다리 지원사업 | KOTRA·김제시 | 제외: 김제시 소재 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128168
+- 2026-11-29 | 2026-12-11 | [충북] 경제자유구역 입주기업 글로벌 사업화 프로그램 재공고 | 충북바이오산학융합원 | 제외: 충북 경자구역 입주기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128174
+- 2026-11-29 | 예산 소진 시 | 2026년 소상공인 정책자금 융자사업 공고(변경) | 중기부 | 제외: 소상공인 대상·변경 공고 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-11-29 | 없음 | 선불전자지급수단 제도 개선 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88238
+- 2026-11-29 | 2026-11-30 | 2026년 중기부 수출바우처 정산 일정 공지 | 수출바우처 | 제외: 기존 참여기업 정산 안내 | https://www.exportvoucher.com/portal/board/boardList?bbs_id=1
+
+## 2026-11-30
+- 2026-11-30 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D) | 과기정통부·NIPA | 지원 후보(업력·지역·컨소시엄 요건 〔확인〕) | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284238&flag=rndList
+- 2026-11-30 | 2026-12-06 18:00 | 2026년 12월 KICXUP 서울 입주기업 모집 | 한국산업단지공단·씨엔티테크 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179852
+- 2026-11-30 | 예산 소진 시(목록 2026-12-31) | 서울 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울경제진흥원 | 지원 후보(중동 영향 수출 운송 건 보유 시) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-11-30 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대산학협력단(서울 AI 허브) | 제외: 2020-01 이후 설립 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-11-30 | 2026-12-18 18:00 | 포용금융 기획형 샌드박스 사업자 모집 | 금융위원회 | 제외: 지정 과제 금융회사 대상 | https://www.fsc.go.kr/no010101/88235
+- 2026-11-30 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-11-30 | 2026-11-30 18:00 | 2026 벤처브릿지 오픈이노베이션 1회차(AI, 미래 모빌리티) | 알파브라더스 | 제외: 아산시 소재·이전 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803
+- 2026-11-30 | 2026-12-10 | 2026 충청 스타트업 벤처포럼 3회차 파트너링 | 알파브라더스 | 제외: 네트워킹 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179889
+- 2026-11-30 | 2026-12-04 | 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 입주·이전 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-11-30 | 2026-12-08 | 2026년 2차 해외 온라인 플랫폼 판로지원 | 소상공인시장진흥공단 | 제외: 소상공인 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128092
+- 2026-11-30 | 2026-11-30~12-07 | K-문샷 정책연구과제 재공고(BCI·성과확산·태양전지 기획 등) | 과기정통부 | 제외: 정책연구 용역 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+
+## 2026-12-01
+- 2026-12-01 | 2026-12-11 18:00 | 2026년 서울창업센터 관악 하반기 입주기업 모집 | 서울창조경제혁신센터 | 지원 후보(신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179878
+- 2026-12-01 | 2026-12-15 19:00 | 2026년 특허출원·등록 비용 바우처 지원사업 18차 | 한국중소기업발전협회 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179894
+- 2026-12-01 | 2026-12-18 18:00 | 포용금융 기획형 샌드박스 사업자 모집(금융위 공고 제2026-764호) | 금융위원회·한국핀테크지원센터 | 지원 후보(과제 적합성 〔확인〕) | https://www.fsc.go.kr/po040200/88260
+- 2026-12-01 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대 산학협력단 | 제외: 2020-01 이후 설립 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-12-01 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 사업 재공고(표준모델 AX R&D) | 과기정통부·NIPA·대구디지털혁신진흥원 | 제외: 대구 소재 주관·바이오 제조 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977
+- 2026-12-01 | 2026-12-04 | 2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 입주기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-12-01 | 조기마감(11-27) | [서울] 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울경제진흥원 | 제외: 예산 소진 마감·수출 물류비 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-12-01 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 제외: 인천 소재 한정 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11352
+- 2026-12-01 | 2027-01-31 | 인천 연구장비 공동활용 지원사업 연장공고 | 인천테크노파크 | 제외: 인천 소재 한정 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11347
+- 2026-12-01 | 2026-12-14 18:00 | 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 초창패 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-01 | 2026-12-11 16:00 | 2026년 3차 포텐셜씨드 경작형 프로그램 | 울산창조경제혁신센터 | 제외: 업력 5년 이내 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860
+- 2026-12-01 | 2027-01-03 | 2027 창업혁신공간 남서부권(안양) 입주 | 경기 | 제외: 업력 3년 미만 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179920
+- 2026-12-01 | 2026-12-14 23:59 | dcamp global Gateway x GENDA Capital | 디캠프 | 제외: 엔터테인먼트 업종 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891
+- 2026-12-01 | 2026-12-28 15:00 | 2027년 글로벌 액셀러레이팅(GMEP) 주관기관 모집 | 창업진흥원 | 제외: 운영기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-01 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구사업 | KETEP | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128143
+- 2026-12-01 | 2026-12-04 | [전남광주] 드론기업 역량강화 지원사업 재공고(R&D) | 전남테크노파크 | 제외: 드론·지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128156
+- 2026-12-01 | 2026-12-14 | 창원시 3차 의료기기 부품·모듈 국산화 기술개발 연장 공고 | 창원산업진흥원 | 제외: 창원·의료기기 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128091
+- 2026-12-01 | 2026-12-07 | DSC 2027 광저우 치과전시회 수출컨소시엄 참가기업 모집 | 중기중앙회 | 제외: 치과기자재 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128171
+- 2026-12-01 | 2026-12-06 | 김제시 2차 수출사다리 지원사업 | KOTRA | 제외: 김제 공장 등록 기업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128168
+- 2026-12-01 | 2026-12-08 | 2차 해외 온라인 플랫폼 판로지원 소상공인 통합 공고 | 소상공인시장진흥공단 | 제외: 소상공인 전용 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128092
+- 2026-12-01 | 2026-12-01 | 초고효율 다중접합 태양전지 실증센터 기획연구 재공고 외 정책연구 3건 | 국가과학기술연구회 등 | 제외: 정책연구·학술 | https://www.ntis.go.kr
+- 2026-12-01 | 2026-12-01~02 | ART-AI 숏폼 워크숍·보건의료 빅데이터 포럼·한양대 AI 창업 특강·시흥 워케이션 | 각 기관 | 제외: 행사·교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179857
+- 2026-12-01 | 없음 | 수출바우처 정산 일정·협약만료 수행기관 교육 안내 | KOTRA | 제외: 행정 안내 | https://www.exportvoucher.com/portal/board/boardView?bbs_id=1&ntt_id=13186
+- 2026-12-01 | 없음 | AI 친화적 금융공공데이터 추가 개방 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88237
+
+## 2026-12-02
+- 2026-12-02 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 | 인천광역시·인천테크노파크 | 지원 후보(충족 신산업 10년·인천 소재 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128218
+- 2026-12-02 | 예산 소진 시 | 2026년 인천 중소기업 연구조직 설립 지원사업 (메일) | 인천테크노파크 | 지원 후보(자격 〔확인〕) | 메일
+- 2026-12-02 | 2026-12-18 18:00 | '26년 기획형 혁신금융서비스(포용금융 샌드박스) 지정 신청 | 금융위원회·한국핀테크지원센터 | 업종 확인 필요(신청 주체 금융회사 한정 여부) | https://www.fsc.go.kr/no010101/88235
+- 2026-12-02 | 〔확인〕 | 2027년 조달청 우수제품 지정계획 | 조달청 | 업종 확인 필요(물품·SW 우수제품) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128194
+- 2026-12-02 | 2026-12-11 23:59 | 2026년 3차 서울 AI 허브 신규 입주기업 모집 | 서울대학교산학협력단(서울 AI 허브) | 제외: 2020-01 이후 설립 기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875
+- 2026-12-02 | 2026-12-14 18:00 | 2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 2023~2026 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-02 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 재공고(표준모델 AX R&D) | 과기정통부·NIPA | 제외: 대구 소재 주관 필수·바이오의료 제조 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977&ancmPrg=ancmIng
+- 2026-12-02 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 창업진흥원 | 제외: 주관기관(AC) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-02 | 2026-12-23 | 첨단산업 특화 AI 합성데이터 상용화 기술개발 수요조사 | 중소기업기술정보진흥원 | 제외: 수요조사·양자·우주항공 분야 | https://www.smtech.go.kr/front/ifg/no/notice01_detail.do?bitmSeq=557869
+- 2026-12-02 | 조기 마감 | 2026년 중동상황 대응 수출위기 극복 물류지원금 추가 모집 | 서울시·SBA | 제외: 11-27 조기 마감·실물 수출 물류 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128124
+- 2026-12-02 | 예산 소진 시 | 2026년 중소기업 정책자금 융자계획 변경 공고 | 중기부·중진공 | 제외: 홈플러스 피해기업 금리 변경 건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128114
+- 2026-12-02 | 예산 소진 시 | 송파구 2026년 중소기업 융자지원 계획 | 송파구청 | 제외: 송파구 소재 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128149
+- 2026-12-02 | 2027-01-31 | 2026년 인천 연구장비 공동활용 지원사업 연장 | 인천테크노파크 | 제외: 하드웨어 장비 사용료 지원 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128202
+- 2026-12-02 | 2026-12-25 | 충북 AX 수준진단·컨설팅 수요기업 모집 | 충북테크노파크 | 제외: 충북 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128206
+- 2026-12-02 | 〔확인〕 | 2026년 2차 전남광주 AI 유망기업 사업화 | 전남광주 | 제외: 전남광주 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+
+## 2026-12-03
+- 2026-12-03 | 2026-12-10 15:00 | 글로벌 이노베이션 포럼 2027 글로벌 스타트업 IR 피칭대회 참가기업 모집 (메일) | 서울경제진흥원 | 지원 후보(자격 〔확인〕) | 메일
+- 2026-12-03 | 2026-12-17 17:00 | 2026 AI 솔루션 세미나 AI 트랜스포메이션 전략(5회차) | 오픈놀·서울창업허브 창동 | 지원 후보(교육 행사) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-03 | 2026-12-18 18:00 | 포용금융 기획형 혁신금융서비스(규제샌드박스) 지정 신청 | 금융위원회·금융감독원·한국핀테크지원센터 | 지원 후보(과제 적합성 〔확인〕) | https://www.fsc.go.kr/no010101/88235
+- 2026-12-03 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천광역시·인천테크노파크 | 업종 확인 필요(4차산업·바이오융합, 인천 거점 요건)·업력 충족(신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11352
+- 2026-12-03 | 2026-12-04 | 2026 2차 전남광주 AI 유망기업 맞춤형 사업화 지원 | 인공지능산업융합사업단 | 제외: 전남광주 입주·이전 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128146
+- 2026-12-03 | 2026-12-04 17:00 | 2026년 지역거점 AX 혁신 기술개발 신규과제 재공고(표준모델 AX R&D) | 과기정통부·지역거점AX혁신기술개발사업단 | 제외: 대구 소재·바이오의료 제조 지정공모 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977&ancmPrg=ancmIng
+- 2026-12-03 | 2026-12-15 | 4차 대덕특구 기업 애로해결 바우처 | 대전 | 제외: 대덕특구 소재 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128239
+- 2026-12-03 | 2026-12-25 | AX 수준진단·컨설팅 수요기업 수시 모집 | 충북 | 제외: 충북 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128206
+- 2026-12-03 | 2026-12-11 | 중국(상하이) 시장개척단 | 충남 | 제외: 충남 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128207
+- 2026-12-03 | 2026-12-06 | 김제시 2차 수출사다리 | 김제시 | 제외: 김제시 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128168
+- 2026-12-03 | 2026-12-04 | 전남광주 드론기업 역량강화 재공고(R&D) | 전남광주 | 제외: 드론 분야·지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128156
+- 2026-12-03 | 2026-12-07 | 중국 광저우 국제치과전시회(DSC 2027) 수출컨소시엄 | 〔확인〕 | 제외: 치과·의료 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128171
+- 2026-12-03 | 2026-12-08 | 글로벌 의료기기 수출상담회(GMEP 2027) | 〔확인〕 | 제외: 의료기기 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128232
+- 2026-12-03 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구 신규과제 | 기후에너지환경부·KETEP | 제외: 에너지 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937&ancmPrg=ancmIng
+- 2026-12-03 | 2026-11-30 | K-문샷 미션 지향형 연구개발성과 후속연계 기획 정책연구 재공고 | 과기정통부 | 제외: 정책연구 용역·마감 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284018&flag=rndList
+- 2026-12-03 | 〔확인〕 | 수출바우처 2026 하반기 협약만료 수행기관 교육 이수·서약서 제출 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13186
+- 2026-12-03 | 2027-01-31 | 2026 인천 연구장비 공동활용 지원사업 연장공고 | 인천테크노파크 | 제외: 인천 소재 기업 한정·장비 사용료 지원 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11347
+- 2026-12-03 | 2026-12-15 11:00 | 2027 볼로냐 코스모프로프 서울시 공동관 참가기업 모집 | 서울경제진흥원 | 제외: 뷰티 분야 | https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=0&mid=5c1f0f82-3ced-f111-b404-d4f5ef4a1e33
+- 2026-12-03 | 2026-12-18 | 2027년 상상비즈아카데미 5기 운영 파트너 모집 | 서울경제진흥원 | 제외: 교육 운영기관 모집 | https://www.sba.seoul.kr/Pages/BusinessApply/PostingDetail.aspx?p=0&mid=eb5925e1-2aea-f111-b404-d4f5ef4a1e33
+
+## 2026-12-04
+- 2026-12-04 | 2026-12-10 15:00 | CES 2027 연계 글로벌 스타트업 IR 피칭대회 참가기업 모집 (메일) | 서울경제진흥원 | 지원 후보(자격 〔확인〕) | 메일
+- 2026-12-04 | 2026-12-17 17:00 | 2026 AI 솔루션 세미나 – AI 트랜스포메이션 전략 (서울창업허브 창동) | (주)오픈놀 | 지원 후보(행사) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-04 | 2026-12-11 18:00 | 2026년 국토교통 창업지원센터 입주기업 추가 모집 | 국토교통과학기술진흥원 | 업종 확인 필요(국토교통 분야)·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943
+- 2026-12-04 | 2026-12-14 18:00 | 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 2023~2026 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-04 | 2026-12-21 | 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 | 인천테크노파크 | 제외: 인천 본사·공장·연구소 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-04 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 대구 지역거점·로봇 지정과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025137&ancmPrg=ancmIng
+- 2026-12-04 | 2026-12-04 | 대구 지역거점 AX 혁신 기술개발 재공고(표준모델 AX R&D) | 과기정통부·대구디지털혁신진흥원 | 제외: 대구 소재 한정·바이오 제조 지정과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024977&ancmPrg=ancmIng
+- 2026-12-04 | 2026-12-15 | 4차 대덕특구 기업 애로해결 바우처 | 대전창조경제혁신센터 | 제외: 대덕특구 소재 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128239
+- 2026-12-04 | 2026-12-10 | 2차 경북PRIDE기업 글로벌 비즈니스 스케일업 추가 모집 | 경상북도경제진흥원 | 제외: 경북PRIDE기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128234
+- 2026-12-04 | 2026-12-24 | 2027 첨단산업 스케일업 참여 희망기업 수요조사 | 의정부시 | 제외: 의정부 소재·이전 기업 한정 수요조사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179947
+- 2026-12-04 | 2026-12-23 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 대학 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-04 | 2026-12-13 | 2026년 제2차 공간정보 창업지원센터 입주기업 모집 | 한국국토정보공사 | 제외: 공간정보 분야 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179905
+- 2026-12-04 | 2026-12-09 | 2026년도 4차 전력정보화 및 정책지원사업(재생에너지) | 한국에너지공단 | 제외: 에너지 분야 지정공모 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025077&ancmPrg=ancmIng
+- 2026-12-04 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구 | 한국에너지기술평가원 | 제외: 에너지 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024937&ancmPrg=ancmIng
+- 2026-12-04 | 2026-12-15 | 2027 볼로냐 코스모프로프 서울시 공동관 참가기업 모집 | 서울경제진흥원 | 제외: 화장품 분야 | https://www.sba.seoul.kr/Pages/BusinessApply/Posting.aspx
+
+## 2026-12-05
+- 2026-12-05 | 2026-12-15 | MWC 2027 - 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128269
+- 2026-12-05 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 지원 후보(인천 소재 요건 〔확인〕) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-05 | 〔확인〕 | 2027년 스마트 제조혁신 정부지원사업 통합공고 (메일) | 시너지시스템즈 뉴스레터 | 업종 확인 필요(제조) | 메일
+- 2026-12-05 | 2026-12-14 18:00 | 2026년 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집 | 씨엔티테크 | 제외: 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-05 | 2026-12-09 | 2026년 지역거점 AX 혁신 기술개발 사업 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 휴머노이드 제품 과제·사업 분야 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128249
+- 2026-12-05 | 2026-12-28 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024837
+- 2026-12-05 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-05 | 2026-12-23 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-05 | 2026-12-15 | 2026년 4차 대덕특구 기업 애로해결 바우처 지원사업 | 대전창조경제혁신센터 | 제외: 대덕특구 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128239
+- 2026-12-05 | 2026-12-25 | 2026 AX 성숙도 진단 및 컨설팅 수요기업 모집 | 충북테크노파크 | 제외: 충북 지역 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128206
+- 2026-12-05 | 2026-12-11 | 2026년 2차 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 | 전북테크노파크 | 제외: 전북 지역 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128222
+- 2026-12-05 | 2026-12-31 | 2027년 Central Market H·E·B 입점 지원 사업 | KOTRA | 제외: 미국 유통매장 입점(소비재) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128212
+- 2026-12-05 | 2026-12-08 | 2027년 글로벌 의료기기 수출상담회(GMEP 2027) 참가기업 모집 | KOTRA | 제외: 의료기기 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128232
+- 2026-12-05 | 2026-12-15 | 2027 볼로냐 코스모프로프 서울시 공동관 참가기업 모집 | 서울경제진흥원 | 제외: 뷰티 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128219
+- 2026-12-05 | 2026-12-17 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략 | 서울창업허브 창동 | 제외: 교육·세미나 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-05 | 2026-12-09 | [창업 교육] 국내 기업의 해외 진출 및 B2B 영업 전략 | 광진경제허브센터 | 제외: 교육·세미나 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179956
+
+## 2026-12-06
+- 2026-12-06 | 2026-12-09 18:00 | 국내 기업의 해외 진출 및 B2B 영업 전략 교육(링크드인+AI 활용) | 광진경제허브센터·스테이지나인 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179956
+- 2026-12-06 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보(업력 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128269
+- 2026-12-06 | 2026-12-17 17:00 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략(1:1 컨설팅 포함) | 서울창업허브 창동·오픈놀 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-06 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·바이오융합, 인천 거점 필수)·충족(신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-06 | 〔확인〕 | 2027년 조달청 우수제품 지정계획 | 조달청 | 업종 확인 필요(물품·SW) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128194
+- 2026-12-06 | 2026-12-14 18:00 | 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-06 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 휴머노이드 분야·대구 거점 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128249
+- 2026-12-06 | 예산 소진 시 | 인천 연구장비 공동활용 지원 연장 | 인천테크노파크 | 제외: 인천 소재 한정·장비 사용료 지원 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128202
+- 2026-12-06 | 2026-12-18 | 2027 서울영커리언스 인턴십 참여기업 모집 | 서울특별시 | 제외: 인력 지원·키워드 무관 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128214
+- 2026-12-06 | 2026-12-31 | 2027 Central Market H·E·B 입점 지원 | KOTRA 달라스무역관 | 제외: 소비재 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128212
+- 2026-12-06 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-06 | 2026-12-23 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 대학 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-06 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-06 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구사업 | 기후에너지환경부·KETEP | 제외: 에너지 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-06 | 2026-12-09 | 2026년 4차 전력정보화 및 정책지원사업(재생에너지) | 기후에너지환경부·한국에너지공단 | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128270
+
+## 2026-12-07
+- 2026-12-07 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보(업력·지원금액 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128269
+- 2026-12-07 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 지역·업종 확인 필요(인천 소재·4차산업)·충족(신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-07 | 2026-12-14 18:00 | 2026 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 | 씨엔티테크 | 제외: 2023~2026 초기창업패키지 선정·졸업기업 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911
+- 2026-12-07 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 휴머노이드 응용제품 분야 지역거점 과제 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128249
+- 2026-12-07 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-07 | 2026-12-23 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관(대학) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-07 | 2026-12-17 | 2026 AI 솔루션 세미나(서울창업허브 창동) | 오픈놀 | 제외: 교육 세미나 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888
+- 2026-12-07 | 2026-12-25 | 충북 AX 수준진단·컨설팅 수요기업 모집 | 충북테크노파크 | 제외: 충북 지역 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128206
+- 2026-12-07 | 2026-12-15 | 4차 대덕특구 기업 애로해결 바우처 | 대전창조경제혁신센터 | 제외: 대덕특구 기업 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128239
+- 2026-12-07 | 2027-02-02 | 2027년 한-스페인 에너지국제공동연구 | 기후에너지환경부·KETEP | 제외: 에너지 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284079&flag=rndList
+- 2026-12-07 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+
+## 2026-12-08
+- 2026-12-08 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업통상부·한국무역협회 | 지원 후보 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128269
+- 2026-12-08 | 2026-12-18 15:00 | 2027년 서울영커리언스 인턴십 참여기업 모집 | 서울시·서울창조경제혁신센터 | 지원 후보 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179952
+- 2026-12-08 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성(신안보 분야) 참여기업 모집 | 중기부·중소기업기술정보진흥원 | 지원 후보(9대 분야 AI 해당·안보 적격성 〔확인〕) | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-08 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·인천 소재)·충족(신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11352
+- 2026-12-08 | 2026-12-28 17:00 | 인천스타트업파크 2027년 1차 신규 입주기업 모집 | 인천테크노파크 | 업종 확인 필요(4차산업·본사 이전)·충족(신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11366
+- 2026-12-08 | 2026-12-09 | 지역거점 AX 혁신 기술개발 재공고(응용 제품 AX R&D) | 산업통상부·대구디지털혁신진흥원 | 제외: 대구 소재·휴머노이드 제품 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128249
+- 2026-12-08 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규과제 통합공고 | 과기정통부 〔확인〕 | 제외: 전남광주 실증거점 한정 | https://www.iris.go.kr
+- 2026-12-08 | 예산 소진 시 | 인천 연구장비 공동활용 지원사업 모집 연장 | 인천테크노파크 | 제외: 연구장비 사용료 지원·사업 무관 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128202
+- 2026-12-08 | 2026-12-10 | 2027 과학기술xAI수학파운데이션모델개발 RFP 사전공고 | 과기정통부 〔확인〕 | 제외: 기초연구 | https://www.ntis.go.kr
+- 2026-12-08 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성(신약·디지털헬스·바이오소재) | 중기부·중소기업기술정보진흥원 | 제외: 바이오 분야 | https://www.smtech.go.kr
+- 2026-12-08 | 〔확인〕 | 초격차 스타트업 기술사업화·창업중심대학 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-08 | 〔확인〕 | 2027년 이노비즈 기업 대상 정부 인건비 지원사업 안내 (메일) | 노무법인 태영 | 제외: 민간 대행 홍보 메일 | 메일
+
+## 2026-12-09
+- 2026-12-09 | 2026-12-10 17:00 | 2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D) | 과기정통부·산업통상부·NIPA | 업종 확인 필요(지역거점·응용 제품 AX)·업력 〔확인〕 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284651&flag=rndList
+- 2026-12-09 | 2026-12-21 16:00 | 인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집 | 인천테크노파크 | 업종 확인 필요(인천 본사·공장·연구소 소재 요건)·업력 충족(신산업 10년) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939
+- 2026-12-09 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 "신안보 분야" 참여기업 모집 | 중기부·TIPA | 업종 확인 필요(신안보 분야 범위)·업력 〔확인〕 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-09 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 제약바이오 3개 분야(신약개발·디지털헬스 의료기기·바이오소재) | 중기부·TIPA | 제외: 제약바이오 분야 | https://www.smtech.go.kr/front/ifg/no/notice02_list.do
+- 2026-12-09 | 〔확인〕 | 2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 모집 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-09 | 〔확인〕 | 2027년 창업중심대학 신규 주관기관 모집 | 중기부·창업진흥원 | 제외: 대학 주관기관 모집 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941
+- 2026-12-09 | 〔확인〕 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 모집 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-09 | 2026-12-28 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 제조 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284740&flag=rndList
+- 2026-12-09 | 2026-12-10 | 2027년도 과학기술xAI수학파운데이션모델개발 신규과제 RFP 사전공고 | 과기정통부 | 제외: RFP 사전공고(의견수렴) | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284744&flag=rndList
+- 2026-12-09 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-09 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(인공지능·데이터 활용과정) | 숭실대학교산학협력단 | 제외: 개인 교육과정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-09 | 없음 | 新산업 창업지원·모태펀드 등 정책성펀드 면책 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88318
+
+## 2026-12-10
+- 2026-12-10 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성 참여기업 모집(신안보 AI 분야 등) | 중기부·중소기업기술정보진흥원 | 지원 후보(분야 적합성·성장률 요건 〔확인〕) | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1
+- 2026-12-10 | 2026-12-31 18:00 | 2027년 서울창업성장센터 운영사업 입주기업 모집 | 키스트이노베이션 | 지원 후보(업력 충족 〔확인〕 신산업 특례 적용 여부·서울 소재 요건) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179969
+- 2026-12-10 | 〔확인〕 | 2026년 지역거점 AX 혁신 기술개발 사업 재공고(응용 제품 AX R&D) | 다부처·정보통신산업진흥원 | 업종 확인 필요(지정공모·지역 요건) | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 2027-01-04 14:00 | 2027년 사이버보안 데이터 확보·공급 지원사업 수행기관 모집 | KISA | 제외: 보안 데이터 수행기관·10개사 이상 컨소시엄 | https://www.kisa.or.kr/401/form?page=1&postSeq=3814
+- 2026-12-10 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-10 | 2027-01-05 | 2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-10 | 2026-12-23 | 2027년도 초격차 스타트업 프로젝트 기술사업화 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953
+- 2026-12-10 | 2026-12-28 | 2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887
+- 2026-12-10 | 없음 | 新산업 창업지원·모태펀드 등 정책성펀드 면책 | 금융위원회 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88318
+
+## 2026-12-11
+- 2026-12-11 | 2026-12-11 또는 12-13 18:00 〔확인〕 | 2027년 디지털기술융합센터 입주기업 모집(1차, 블록체인) | 인천테크노파크 | 지원 후보 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11376
+- 2026-12-11 | 2026-12-15 | MWC 2027 4YFN 한국 공동관 참가기업 모집 | 산업부·한국무역협회 | 지원 후보(자격 〔확인〕) | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128269
+- 2026-12-11 | 2026-12-28 17:00 | 인천스타트업파크 2027년 1차 신규 입주기업 모집 | 인천테크노파크 | 지원 후보(충족 신산업 10년) | https://www.itp.or.kr/intro.asp?tmid=13&seq=11366
+- 2026-12-11 | 2026-12-31 | 2027 일본 도쿄 K-IT·AI DX 수출컨소시엄(IT Week Spring 한국관) | 중기부·한국디지털컨버전스협회 | 지원 후보(자격 〔확인〕) | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128331
+- 2026-12-11 | 2027-01-06 17:00 | 2027년 AX실증밸리조성(R&D) 신규과제 | 과기정통부·인공지능산업융합사업단 | 지원 후보(전남광주 참여 50%·컨소시엄 필수) | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025157&ancmPrg=ancmPre
+- 2026-12-11 | 〔확인〕 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(원문 〔확인〕) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-11 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성(신안보 분야) | 중기부·중소기업기술정보진흥원 | 업종 확인 필요(신안보 9대 분야) | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-11 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성(신약개발·디지털헬스 의료기기·바이오소재) | 중기부·중소기업기술정보진흥원 | 제외: 제약바이오 분야 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02887&buclCd=S9J02&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-11 | 2026-12-28 | 2027년 국산양자컴퓨터 그랜드 제조 챌린지 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 하드웨어 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024837&ancmPrg=ancmIng
+- 2026-12-11 | 2026-12-10 | 과학기술xAI수학파운데이션모델개발 RFP 사전공고 | 한국연구재단 | 제외: 사전공고 의견수렴 마감, 본공고 추적 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284744
+- 2026-12-11 | 2026-12-10 | 우리의과학연구지원(K-Science) RFP 사전공고 | 한국연구재단 | 제외: 기초과학 사전공고 | https://www.ntis.go.kr/rndgate/eg/un/ra/view.do?roRndUid=1284741
+- 2026-12-11 | 2027-01-05 18:00 | 2027년 농업과학기술 연구개발사업 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025097&ancmPrg=ancmIng
+- 2026-12-11 | 2026-12-15 | 국제협력 분야 정책연구과제 공모 | 한국연구재단 | 제외: 정책연구 용역 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025237&ancmPrg=ancmPre
+- 2026-12-11 | 2026-12-16 | 범부처 신속대응R&D KEIT 전담 지정 과제 | KEIT | 제외: 기선정 과제 협약용 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025217&ancmPrg=ancmIng
+- 2026-12-11 | 예산 소진 시 | 순천시 AI 맞춤형 비즈니스 솔루션 보급사업 | 순천시 | 제외: 순천 소상공인 대상 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128290
+- 2026-12-11 | 예산 소진 시 | 부산 신발기업 해외물류 바우처 | 부산테크노파크 | 제외: 부산 신발기업 한정 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128273
+- 2026-12-11 | 12-15~2027-01-14 | 업종별 수출컨소시엄·해외전시 다수(디지털헬스케어·세라믹·자동차부품·방송콘텐츠·건기식·가구·미용·패션·김해·완도·농산업) | 중기부 외 | 제외: 업종·지역 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do
+- 2026-12-11 | 2026-12-18 | 전북 4극3특 오픈이노베이션랩 | 전북 | 제외: 전북 지역 사업 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128261
+- 2026-12-11 | 2026-12-13 | 모두의 창업 재도전 프로그램 2회차 | 관악중소벤처진흥원 | 제외: 창업 3년 미만·교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975
+- 2026-12-11 | 2026-12-21 | 숭실대 프로그래밍 머슬캠프(AI·데이터) | 숭실대 산학협력단 | 제외: 교육 프로그램 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-11 | 2026-12-15 | 창업보육센터·충북중기청 수출상담회 | 충북대학교 | 제외: 상담회 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179955
+- 2026-12-11 | 2026-12-17 | 2026년 서울형 R&D 성과공유회 | 서울경제진흥원 | 제외: 행사(2027 계획 안내) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179960
+- 2026-12-11 | 2026-12-16 | 극지 데이터 융합 스케일업 데모데이 참관객 모집 | 극지연구소 | 제외: 참관 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964
+- 2026-12-11 | 2026-12-11 | 블록체인 칼리지 오픈클래스 | 인천테크노파크 | 제외: 교육 행사 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11375
+- 2026-12-11 | 2026-12-21 | 인천 ICT이노베이션스퀘어 확산사업 참여기관 | 인천테크노파크 | 제외: 교육기관·대학 컨소시엄 대상 | https://www.itp.or.kr/intro.asp?tmid=14&seq=11370
+- 2026-12-11 | 해당 없음 | 수출바우처 정산 일정 변경·디자인 검수 웹하드 종료 공지 | 중진공·KIDP | 제외: 기존 참여기업 공지 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13224
+- 2026-12-11 | 2026-12-21 〔확인〕 | 2027 중소기업 혁신바우처 시제품제조 공급기업 모집 (메일) | 서울창조경제혁신센터 | 제외: 제조 공급기업 모집 | 메일
+
+## 2026-12-12
+- 2026-12-12 | 2026-12-31 | 2027년 일본 도쿄 K-IT·AI DX시장 전략진출 수출컨소시엄(IT Week Spring) 한국관 참가기업 모집 | 중기부·한국디지털컨버전스협회 | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128331
+- 2026-12-12 | 2027-01-05 23:59 | 2026 디캠프 배치 10기 모집 | 은행권청년창업재단 | 지원 후보(Pre-money 300억 원 미만 요건 〔확인〕) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979
+- 2026-12-12 | 〔확인〕 | 2027 SelectUSA Investment Summit 한국참관단 모집 (메일) | 주한미국대사관 상무부 | 지원 후보 | 메일
+- 2026-12-12 | 세부사업별 상이 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(세부 공고 대기) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128349
+- 2026-12-12 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 "신안보 분야" 참여기업 모집 | 중기부·TIPA | 업종 확인 필요·업력 〔확인〕 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-12 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규지원 대상과제 | 과기정통부·인공지능산업융합사업단 | 업종 확인 필요(도시·생활·모빌리티 AX 지정과제) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128296
+- 2026-12-12 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대 글로벌창업대학원 | 제외: 개인(미취업 청년) 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-12 | 2026-12-14 | 아태 AI 특화지구 올인원 AI 사업화지원 추가모집 | 광주정보문화산업진흥원 | 제외: 전남광주 사업장 보유 요건 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128317
+- 2026-12-12 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성 신약개발·디지털헬스 의료기기·바이오소재 | 중기부·TIPA | 제외: 제약바이오 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128288
+- 2026-12-12 | 2026-12-30 | 2026년 IoT가전 개발 및 데이터분석 수요기업 모집 | 한국전자정보통신산업진흥회 | 제외: IoT 가전 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128348
+- 2026-12-12 | 2026-12-20 | 2027년 해외공동물류센터 사업 | KOTRA | 제외: 상품 수출 물류 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128352
+- 2026-12-12 | 2027-06-02 | 2027년 ICT 학점연계 프로젝트 인턴십 | 정보통신기획평가원 | 제외: 대학생 인턴 인력 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128350
+- 2026-12-12 | 2026-12-28 | 2027년 국산양자컴퓨터 그랜드 제조 챌린지 | 과기정통부·한국연구재단 | 제외: 양자컴퓨팅 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128285
+- 2026-12-12 | 2027-01-05 | 2027년 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128292
+
+## 2026-12-13
+- 2026-12-13 | 〔확인〕 사업별 개별 공고 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(개별 모집공고 확인) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2027-01-06 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2027-01-06 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-13 | 2026-12-30 18:00 | 2027년 신성장 분야 혁신기업 육성 참여기업 모집(신안보·제약바이오·기후테크·K-소비재) | 중기부·TIPA·중진공 | 제외: 대상 분야 불일치 | https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?ancmId=S02885&buclCd=S9J01&dtlAncmSn=1&schdSe=MO5005&aplySn=1
+- 2026-12-13 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 예비창업자·업력 1년 미만 개인 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-13 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터) | 숭실대학교산학협력단 | 제외: 개인 교육 과정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-13 | 2026-12-13 | 모두의 창업 재도전 프로그램 2회차(AI) | 관악중소벤처진흥원 | 제외: 재도전 창업자 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179975
+- 2026-12-13 | 2026-12-15 | 창업보육센터·충북중기청 수출상담회 | 충북대학교 | 제외: 충북 지역 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179955
+- 2026-12-13 | 2026-12-16 | 극지 데이터 융합 스케일업 최종 데모데이 참관객 모집 | 콜즈다이나믹스 | 제외: 참관 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179964
+- 2026-12-13 | 없음 | 전금업·온투업 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
+- 2026-12-13 | 2027-01-05 | 2027년도 농촌진흥청 농업과학기술 R&D 신규과제 1차공모 | 농촌진흥청 | 제외: 농업 분야 | https://www.ntis.go.kr/rndgate/eg/un/ra/mng.do
+- 2026-12-13 | 〔확인〕 | 2027년도 국산양자컴퓨터 그랜드제조챌린지사업 | 과기정통부·한국연구재단 | 제외: 양자컴퓨터 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-13 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 용역 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+
+## 2026-12-14
+- 2026-12-14 | 2026-12-28 18:00 | 2027년 1월 KICXUP 서울 입주기업 모집 | 한국산업단지공단·씨엔티테크 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179977
+- 2026-12-14 | 2027-01-05 23:59 | 2026 디캠프 배치 10기 모집 | 은행권청년창업재단 | 지원 후보(Pre-money 300억 원 미만 〔확인〕) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979
+- 2026-12-14 | 〔확인〕 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(사업별 공고 〔확인〕) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-14 | 2026-12-30 23:59 | KEA 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집 | 한국전자정보통신산업진흥회 | 제외: IoT 가전 제품 기업 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984
+- 2026-12-14 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 개인 대상 AI 실무교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-14 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터) | 숭실대학교산학협력단 | 제외: 개인 대상 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-14 | 2026-12-30 | 2027년 신성장 분야 혁신기업 육성(신안보·신약개발·디지털헬스 의료기기·바이오소재) | 중기부·중소기업기술정보진흥원 | 제외: 4개 분야 모두 사업 분야 불일치 | https://www.smtech.go.kr/front/ifg/no/notice02_list.do
+- 2026-12-14 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-14 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 용역 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-14 | 없음 | 전금업·온투업 등 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
+
+## 2026-12-15
+- 2026-12-15 | 〔확인〕 개별공고별 상이 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(개별공고 확인) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-15 | 2027-01-07 | 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999
+- 2026-12-15 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 참가자 모집 | 국민대학교 | 제외: 개인(미취업 청년·예비창업자) 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-15 | 2026-12-21 | 숭실대 캠퍼스타운 프로그래밍 머슬캠프(AI·데이터 활용과정) | 숭실대학교 | 제외: 개인 교육 과정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179971
+- 2026-12-15 | 〔확인〕 | 2026년도 국제협력 분야 정책연구과제 공모 | 과기정통부·한국연구재단 | 제외: 정책연구 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-15 | 〔확인〕 | 범부처 신속대응R&D KEIT 전담 지정 과제 | 과기정통부·KEIT | 제외: 지정 과제 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-15 | 〔확인〕 | 소상공인 경영안정 바우처 지원사업 시행 수정 공고 | 중기부 | 제외: 소상공인 대상 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-15 | 2026-12-29 16:00 | 2027년 서울창업허브 스케일업센터 파트너스 2차 추가 모집 | 서울경제진흥원 | 제외: 투자기관(VC·AC) 대상 | https://www.sba.seoul.kr/Pages/CustomerCenter/NoticeDetail.aspx?id=c87f690d-99f7-f111-b404-d4f5ef4a1e33
+- 2026-12-15 | 없음 | 전금업·온투업 등 중소 금융사 보안규율·지원제도 개선 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88342
+
+## 2026-12-16
+- 2026-12-16 | 2026-12-20 | 2027년 해외공동물류센터 사업 | 산업통상부·KOTRA | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128352
+- 2026-12-16 | 2026-12-31 | 2027년 일본 도쿄 K-IT·AI DX시장 전략진출 수출컨소시엄(IT Week Spring) 한국관 참가기업 모집 | 중기부·한국디지털컨버전스협회 | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128331
+- 2026-12-16 | 2026-12-31 | 2027년 서비스 BM 해외진출 지원사업 참가기업 모집 | 산업통상부·KOTRA | 지원 후보 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128368
+- 2026-12-16 | 2027-01-06 | 2027년 AX실증밸리조성(R&D) 신규지원 대상과제 (등록 12-08) | 과기정통부·인공지능산업융합사업단 | 지원 후보(업력 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128296
+- 2026-12-16 | 세부사업별 | 2027년 중소기업 수출지원사업 통합공고 | 중기부 | 지원 후보(세부사업별 판정) | https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073228
+- 2026-12-16 | 예산 소진 시 | 2026년 IP담보대출연계 지식재산평가지원사업 변경 공고 | 지식재산처·한국발명진흥회 | 지원 후보(특허 보유 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128343
+- 2026-12-16 | 2026-12-30 | 2026년 IoT가전 개발 및 데이터분석 수요기업 모집 | 산업통상부·KEA | 업종 확인 필요(IoT 가전) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128348
+- 2026-12-16 | 상시 | 2026년 하반기 KCA 중소기업기술마켓 인증기술·제품 모집 | 과기정통부·KCA | 업종 확인 필요(전파·방송·정보통신, KCA 거래기업) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128353
+- 2026-12-16 | 〔확인〕 | 2027년 제조기반기업 공정자동화 구축 지원사업(수정 포함) | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-16 | 〔확인〕 | 2027년도 로봇활용 제조혁신 지원사업 | 중기부 | 업종 확인 필요(제조) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-16 | 2027-01-05 | 국민대학교 AX-Startup 부트캠프 3기 | 국민대학교 글로벌창업대학원 | 제외: 개인 대상 교육 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985
+- 2026-12-16 | 2027-01-07 | 2027년 글로벌스타트업페스티벌(컴업) 주관기관 모집 | 창업진흥원 | 제외: 주관기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179999
+- 2026-12-16 | 2026-12-17 | 2026년도 국제협력 분야 정책연구과제 공모 | 한국연구재단 | 제외: 정책연구 공모 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-16 | 2027-06-02 | 2027년 ICT 학점연계 프로젝트 인턴십 | 과기정통부·IITP | 제외: 인턴십 인력 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128350
+- 2026-12-16 | 2026-12-22 | 2027년 태국 방콕 지식재산·발명 전시회 참가모집 연장 | 지식재산처·한국발명진흥회 | 제외: 발명품 전시 행사 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128356
+- 2026-12-16 | 2027-02-26 | 중국 광저우 세라믹 공급망 수출컨소시엄 | 중기부 | 제외: 세라믹 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128332
+- 2026-12-16 | 2026-12-27 | 중국 상하이 프리미엄 소비재 수출컨소시엄 | 중기부·전북경제통상진흥원 | 제외: 소비재 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128396
+- 2026-12-16 | 2026-12-28 | 일본 치바 건설기계 수출컨소시엄(CSPI) | 중기부 | 제외: 건설기계 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128394
+- 2026-12-16 | 2026-12-28 | 태국 방콕 호레카 전시회 한국관 | 중기부 | 제외: 식품·조리기계 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128407
+- 2026-12-16 | 2026-12-22 | 독일 디지털헬스케어 전시회(DMEA) 수출컨소시엄 | 중기부 | 제외: 의료·헬스케어 업종 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128339
+- 2026-12-16 | 2027-01-14 | 2027년 1차 국가신약개발사업 신규과제 | 보건복지부 | 제외: 바이오 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128404
+- 2026-12-16 | 2027-01-27 | 2027년 국산의료기기 임상평가 지원 | 〔확인〕 | 제외: 의료기기 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128375
+- 2026-12-16 | 2027-01-08 | 한국식품산업클러스터진흥원 공동기술개발 | 한국식품산업클러스터진흥원 | 제외: 식품 R&D | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128383
+- 2026-12-16 | 세부사업별 | 2027년 해양수산연구개발사업 신규과제 통합 공고 | 해양수산부 | 제외: 수산 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128371
+- 2026-12-16 | 12-16~12-31 | 지역 한정 공고(전북 바이오 바우처·강원 BIZ-UP·전북 수출물류비·경북 해외규격·울산 기술로드맵) | 각 지역 기관 | 제외: 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128388 외
+- 2026-12-16 | 2026-12-24 | 인천시·생기원 반도체 R&D 협력지원 | 인천시 | 제외: 반도체 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128311
+- 2026-12-16 | 예산 소진 시 | 소상공인 경영안정 바우처 지원사업 수정 공고 | 중기부·소진공 | 제외: 소상공인 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128398
+- 2026-12-16 | 2027-01-22 | 2027년 상반기 우수 상용품 시범사용 제안제품 | 〔확인〕 | 제외: 국방 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128328
+- 2026-12-16 | 2026-12-28 | 2027년 양자산업협력사업 시행계획 | 산업통상부 | 제외: 기관 대상 산업협력 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128397
+- 2026-12-16 | 예산 소진 시 | 2026년 해외자원개발 특별융자 | 산업통상부 | 제외: 자원개발 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128351
+- 2026-12-16 | 없음 | PG업 정산자금 보호 전자금융거래법 시행령 개정 외 2건 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88368
+
+## 2026-12-17
+- 2026-12-17 | 2026-12-18 13:00 | 2026 글로컬 미래도시 혁신 프로그램 스타트업 역량 강화 1:1 전문가 멘토링 | 서울창업허브 창동·(주)오픈놀 | 지원 후보(업력 제한 없음·선착순 20개사) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179978
+- 2026-12-17 | 2026-12-31 | 2027년도 스케일업 기술사업화 프로그램 2단계(R&D지원) 신규과제 | 산업통상부·KIAT | 제외: 2026년 1단계(BM기획) 수행기관 한정 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025337&ancmPrg=ancmIng
+- 2026-12-17 | 2027-01-06 17:00 | 2027년 안양산업진흥원 제1차 신규 입주기업 모집 | 안양산업진흥원 | 제외: 안양 센터로 본사·연구소·공장 이전 필수 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179980
+- 2026-12-17 | 2026-12-20 23:59 | 한국항공대학교 창업보육센터 신규 입주기업 모집 | 한국항공대학교 산학협력단 | 제외: 창업 5년 이내 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983
+- 2026-12-17 | 2026-12-17 18:00 | 서대문청년창업센터 2027년 상반기 입주기업 모집 | 서대문구청 | 제외: 청년창업기업·사회연대경제기업 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179972
+- 2026-12-17 | 2026-12-29 23:59 | 2027년 초격차 스타트업 프로젝트 민간검증 트랙 대·중견기업 추천공고 | 창업진흥원·SBA | 제외: 대·중견기업 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000
+- 2026-12-17 | 2027-01-15 15:00 | 2027년 디지털콘텐츠기업 성장지원센터 운영 사업수행기관 모집 | NIPA | 제외: 수행기관 대상 | https://www.nipa.kr/home/2-2/17036
+- 2026-12-17 | 2027-01-14 | 2027년 1분기(56차) 사업재편지원사업 참여기업 모집 | 산업통상부·한국경영혁신중소기업협회 | 제외: 사업재편계획 승인 절차 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128411
+- 2026-12-17 | 2026-12-31 | 2026년 스타트업 법률·규제애로 해소 유공 포상 후보자 모집 | 중기부·창업진흥원 | 제외: 포상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128420
+- 2026-12-17 | 2026-12-23 | 천안시 2027년 바르셀로나 MWC 참여기업 모집 | 천안과학산업진흥원 | 제외: 천안 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128431
+- 2026-12-17 | 2026-12-24 | 부천시 2027년 SXSW Expo 참가기업 모집 | 부천산업진흥원 | 제외: 부천 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128412
+- 2026-12-17 | 2026-12-22·2027-01-04 | 전북 오픈이노베이션랩(독일 아헨대 공동R&D 기획·포스코 연계 밋업) | 전북테크노파크 | 제외: 전북 지역자율R&D 사업 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128414
+- 2026-12-17 | 12-18~2027-02-05 | 업종 한정 공고 다수(INTERPETS·서울리빙디자인페어·보스턴 수산박람회·H-E-B 입점·스마트팜 수주·K-F&B·바이오헬스 수출부대비용·마을기업) | 각 기관 | 제외: 업종 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do
+
+
+## 2026-12-18
+- 2026-12-18 | 2026-12-22 17:00 | 2027 여름 미국 인턴십 프로그램 참여기업 모집 (메일) | 서울창조경제혁신센터 | 지원 후보(업력 요건 〔확인〕) | 메일
+- 2026-12-18 | 2026-12-31 18:00 | (상시) 한전KDN 서울본부 창업지원공간 KDN 이음밸리 입주기업 모집 | 한전KDN | 업종 확인 필요(금융·보험업 제외 조항)·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179976
+- 2026-12-18 | 2026-12-31 | 2026년 인천 피지컬 AI 모사·가상환경 실증 지원사업 참여기업 모집 | 인천테크노파크 AI혁신센터 | 업종 확인 필요(피지컬 AI 분야·인천 소재 요건 〔확인〕)·업력 〔확인〕 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11395
+- 2026-12-18 | 2026-12-30 18:00 | 동작구 청석창업지원센터 공유오피스 입주기업 모집 | 동작구청 | 제외: 센터로 사업장 이전 필수(업력 7년 이내 요건은 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179997
+- 2026-12-18 | 2026-12-29 11:00 | 동국대학교 창업보육센터(서울) 신규 입주기업 모집 | 동국대학교창업기술본부 | 제외: 보육센터 입주 공고·키워드 무관(업력 7년 미만 요건은 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179910
+- 2026-12-18 | 2026-12-21 23:59 | 서리풀 창업 모자이크 토크콘서트(투자·금융·경제) | 서초창업스테이션·(주)오픈놀 | 제외: 예비·창업 5년 미만 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179987
+- 2026-12-18 | 2026-12-28 | 2027 야탑유스센터 청년성장지원 이룸 카페 초기창업팀 모집 | 야탑유스센터 | 제외: 카페 운영 초기창업팀 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179991
+- 2026-12-18 | 2026-12-23 | 제12차 DDM 벤처스타트업 아카데미(사업계획서 작성 전략) | 광운대학교산학협력단 | 제외: 교육 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993
+- 2026-12-18 | 2027-01-14 | 2027년 모두의 창업 프로젝트 멘토기관 모집 | 중기부·창업진흥원 | 제외: 멘토기관 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180006
+- 2026-12-18 | 〔확인〕 | 2026년 하반기 창업보육센터 신규 사업자 모집 | 중기부 | 제외: 보육센터 운영기관 대상 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-18 | 2027-01-18 16:00 | 2027년 지역 가상융합산업혁신센터 모집 공고(2건) | NIPA | 제외: 센터 운영 지자체·기관 대상 〔확인〕 | https://www.nipa.kr/home/2-2/17039
+- 2026-12-18 | 〔확인〕 | 2027 글로벌 콘텐츠실증 신규 협력파트너 모집 및 신규 실증과제 접수 | 인천테크노파크 | 제외: 콘텐츠 분야 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11404
+- 2026-12-18 | 〔확인〕 | 2027년 스마트 해양빌리지 수행기업 모집 | 인천테크노파크 | 제외: 해양 분야 수행기업 | https://www.itp.or.kr/intro.asp?tmid=13&seq=11388
+- 2026-12-18 | 2026-12-21 | 2026 서울그린바이오허브 19차 입주기업 신규 모집 | (주)오픈놀 | 제외: 식품·그린바이오 분야 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179965
+- 2026-12-18 | 〔확인〕 | 2026 민관협력 OI 지원 2차 전략과제 해결형(호반건설·무림P&P·HD현대삼호) (메일) | 서울창조경제혁신센터 | 제외: 과제 분야 불일치(건설·바이오소재·조선) | 메일
+- 2026-12-18 | 없음 | 금융위 보도자료 12-15~12-17(적극행정 시상·조사감리 조치·금융투자업규정 개정 등) | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101
+- 2026-12-18 | 2027-01-13 | [대전] 2026년 창업도시 프로젝트 딥테크 융합기술사업화 로드맵 프로그램 참여기업 모집 | 대전창조경제혁신센터 | 제외: 대전 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128445
+- 2026-12-18 | 2027-01-18 | [경북] 2028년 지역디지털기초체력지원사업 지역디지털기업성장지원 신규지원과제 모집 | 중기부·포항테크노파크 | 제외: 경북 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128440
+- 2026-12-18 | 2027-01-12 | 2027년 1차 수성 알파시티 기업 전용 저궤도 위성 통신망 서비스 지원 대상 기업 모집 | 국토교통부·대구테크노파크 | 제외: 대구 수성알파시티 기업 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128436
+- 2026-12-18 | 예산 소진 시 | 2027년 기업훈련 탄력운영제 참여기업 모집 | 고용노동부·한국산업인력공단 | 제외: 직업훈련 제도·키워드 무관 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128423
+- 2026-12-18 | 12-18~2027-01-28 | 기업마당 12-16~12-17 등록 업종·지역 한정 공고(128421~128451 중 농수산·식품·의료기기·이차전지·CCUS·마을기업·관광·디자인·조달 물품) | 각 기관 | 제외: 업종·지역 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do
+
+## 2026-12-19
+- 2026-12-19 | 2027-01-11 | 2027년 CVC투자연계대중견중소기업협력(R&D) 2단계 사업 | 산업통상부·KIAT | 제외: 국가첨단전략산업 6개 분야·1단계 후속투자 유치 기업 한정 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=024957&ancmPrg=ancmIng
+- 2026-12-19 | 〔확인〕 | 2027년도 환경기술개발사업 신규과제 추진계획 | 기후에너지환경부·한국환경산업기술원 | 제외: 환경 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmView.do?ancmId=025417&ancmPrg=ancmIng
+- 2026-12-19 | 2027-01-11 | 항만 자율하역이송장비 AX 실증사업 선정계획 | 해양수산부·해양수산과학기술진흥원 | 제외: 항만 장비 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128462
+- 2026-12-19 | 차수별 | 2027년 벤처나라제품 지정 신청 | 조달청 | 제외: 공공조달 상품 지정 제도·키워드 무관 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128463
+- 2026-12-19 | 2027-02-02 | 2026년 6차 무기체계 부품국산화개발 지원사업 연구개발기관 모집 | 방위사업청·국방기술진흥연구소 | 제외: 국방 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128458
+- 2026-12-19 | 2027-02-26 | [대구] 2026년 창업도시 프로젝트 창업기업 시험인증 분석 지원 | 대구광역시·한국로봇산업진흥원 | 제외: 대구 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128456
+- 2026-12-19 | 12-24~2027-02-28 | 기업마당 12-18 등록 지역·업종 한정 공고(128452 반려동물 수출컨소시엄·128453 대구 동구 기숙사 임차비·128455 대전 방산 인턴십·128457 경남 식품박람회·128459 금산 소상공인·128460 거제 해양수산·128461 남양주 식품대전) | 각 기관 | 제외: 업종·지역 불일치 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do
+- 2026-12-19 | 2026-12-31 18:00 | 2026 스타트업 언론홍보·미디어 콘텐츠 확산 지원사업 12월 모집 | (주)다임·산학뉴스 | 제외: 민간 언론 기사 게재·키워드 무관(업력 7년 이내 요건은 충족 〔확인〕 신산업 특례 적용 여부) | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180010
+- 2026-12-19 | 2027-01-12 | 2027년 ICT 학점연계 프로젝트 인턴십 참여 기업 모집 | (사)한국정보산업연합회 | 제외: 인턴십 인력 사업 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180011
+- 2026-12-19 | 2026-12-22 | 2027년도 종로청년창업센터 입주기업 모집 | 종로구청 | 제외: 청년창업센터 입주 공고·키워드 무관 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180008
+- 2026-12-19 | 12-21~2027-01-29 | K-Startup 12-18 등록 교육·행사·지역 공고(180002 중앙대 창업역량 강화·180003 창원 1인창조기업센터 입주·180004 강동구 청년 컨설팅·180005 실험실 창업 데모데이 투자자 모집·180007 홍익대(세종) 부트캠프·179992 대학생 창업경진대회·179988 서울창업허브 창동 성과공유회) | 각 기관 | 제외: 대상·지역 불일치 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do
+- 2026-12-19 | 없음 | 2027년 정책금융 계획 260.5조 원 중 160조 원 5대 중점분야 공급 | 금융위 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101
+- 2026-12-19 | 2026-12-31 | 스파크랩 스파크클로 2기 모집 (메일) | 와우레터 | 제외: 초기 창업팀 대상 액셀러레이팅 〔확인〕 | 메일
+- 2026-12-19 | 2026-12-31 | 프라이머 배치 30기·크리에이터 이코노미 파운더 3기 모집 (메일) | 와우레터 | 제외: 초기 창업팀 대상 액셀러레이팅 〔확인〕 | 메일
