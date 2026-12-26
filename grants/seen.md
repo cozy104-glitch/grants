@@ -28,3 +28,29 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-26
+- 2026-12-26 | 2026-12-31 18:00 | '26년 4분기 혁신금융서비스 지정 정기신청 | 금융위·한국핀테크지원센터 | 지원 후보(업력 요건 없음) | https://www.fsc.go.kr/no010101/88421
+- 2026-12-26 | 2027-01-03 | 2027년 4YFN 연계 IR 참여기업 모집 | 서울시·서울투자진흥재단 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128539
+- 2026-12-26 | 2027-01-08 | 2027년 수출지원기반활용사업 산업(패키지)바우처 참여기업 모집 | 산업통상부·KOTRA | 지원 후보(업력 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128485
+- 2026-12-26 | 2027-01-08 | 2027년 수출지원기반활용사업 긴급대응바우처 1차 참여기업 모집 | 산업통상부·KOTRA | 지원 후보(대미·EU 수출 요건 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128484
+- 2026-12-26 | 2027-01-12 | 2027년 글로벌마케팅센터 1차 신규 입주기업 모집 | 서울경제진흥원 | 지원 후보(자격 〔확인〕) | https://www.sba.seoul.kr/Pages/BusinessApply/OngoingList.aspx
+- 2026-12-26 | 추후 공지 | 2027년 중소벤처기업부 및 산업통상부 기술개발 지원사업 통합공고 | 중기부·중소기업기술정보진흥원 | 지원 후보(세부공고별 판정 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128517
+- 2026-12-26 | 추후 공지 | 2027년 중앙부처 및 지방정부 창업지원사업 통합공고 | 중기부·창업진흥원 | 지원 후보(세부공고별 판정 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128529
+- 2026-12-26 | 추후 공지 | 2027년 산업기술혁신사업 통합 시행계획 공고 | 산업통상부·KEIT | 지원 후보(세부공고별 판정 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128515
+- 2026-12-26 | 예산 소진시 | 2027년 중소기업 정책자금 융자계획 공고 | 중기부·중소벤처기업진흥공단 | 업종 확인 필요(융자 제외 업종 〔확인〕)·업력 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128512
+- 2026-12-26 | 2027-01-08 | 2027년 스케일업 기술사업화 프로그램 2단계(R&D지원) | 산업통상부·KIAT | 업종 확인 필요(비상장 제조업 한정) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128470
+- 2026-12-26 | 2026-12-30 18:00 | 제1회 한-요르단 기술융합포럼(UJTCF 2027) 한국 스타트업 참가 공모 | 한국생산성본부 | 제외: 산업자동화·사이버보안·그린에너지 분야 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027
+- 2026-12-26 | 2026-12-31 | 2026 벤처브릿지 오픈이노베이션 2회차 참가 기업 모집 | 알파브라더스·호서대 | 제외: 아산시 소재·이전 조건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023
+- 2026-12-26 | 2027-01-22 | 2027년 5극3특 성장엔진 사업화 지원사업 | 중기부·중소기업기술정보진흥원 | 제외: 비수도권 7개 권역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128493
+- 2026-12-26 | 2027-01-25 15:00 | 2027년도 AI컴퓨팅자원 운영기관 모집 | NIPA | 제외: 운영기관 대상 | https://www.nipa.kr/home/2-2/17056
+- 2026-12-26 | 〔확인〕 | 인천혁신모펀드 제6호 4차 출자사업(일반출자) | 인천테크노파크 | 제외: 펀드 운용사 대상 | https://www.itp.or.kr/intro.asp?tmid=13
+- 2026-12-26 | 2027-02-22 | 2026년 3차 AI 기반 분산에너지 특화지역 지원 사업 | 기후에너지환경부·한국에너지공단 | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128540
+- 2026-12-26 | 2027-01-08 | 2027년 기술확산형 협업지능 피지컬AI 현장실증 R&D 컨소시엄 모집 | 과기정통부·캠틱종합기술원 | 제외: 로봇·제조 현장실증 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128479
+- 2026-12-26 | 〔확인〕 | AI 기반 바이오 데이터·소재 통합·활용 지원 사업 2027년도 신규과제 | 한국환경산업기술원 | 제외: 바이오 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-26 | 〔확인〕 | AI 기반 임도 설계 및 유지관리 최적화 기술개발 2027년도 신규과제 | 산림청·한국임업진흥원 | 제외: 산림 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-26 | 2027-01-06 | 2027년 양자전환 애로기술 해결 및 사업화 과제 수요접수 | 과기정통부·한국표준과학연구원 | 제외: 양자 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128538
+- 2026-12-26 | 2026-12-31 | 전북 오픈이노베이션 랩 BM 수립 및 IR 고도화 지원 | 과기정통부·전북테크노파크 | 제외: 전북 지역 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128478
+- 2026-12-26 | 2027-01-13 | 2027년 제조 창업 활성화 지원사업 주관기관 모집 | 중기부·창업진흥원 | 제외: 주관기관 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128495
+- 2026-12-26 | 2027-01-14 | 2027년 모두의 창업 프로젝트 멘토기관 모집 수정공고 | 중기부·창업진흥원 | 제외: 멘토기관 대상 | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-26 | 2027-01-15 | 2027년 1차 서울어워드 우수제품 모집 | 서울경제진흥원 | 제외: 제품 판매 지원 〔확인〕 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128472
