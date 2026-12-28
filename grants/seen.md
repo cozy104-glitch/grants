@@ -607,3 +607,41 @@
 
 ## 2026-12-27
 신규 공고 없음. 출처별 최신 등록일이 2026-12-24이며 전건 기존 기록과 일치함(12-25 공휴일, 12-26~27 주말).
+
+## 2026-12-28
+신규 지원 후보 없음. IRIS 12-28 등록 3건 외 출처별 최신 등록일이 2026-12-24임. 아래 12-21~12-24 등록 건은 이전 실행에서 묶음으로만 보고되어 개별 기록함.
+- 2026-12-28 | 〔확인〕 | 2027년 신규 블루카본 산정 고도화 및 활용기술 개발 사업 신규과제 선정계획 공고 | 해양수산과학기술진흥원 | 제외: 해양·기후 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-28 | 〔확인〕 | 2027년 반려동물난치성질환극복기술개발사업 시행계획 공고 | 농림식품기술기획평가원 | 제외: 수의·바이오 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-28 | 〔확인〕 | test (공고번호 SP_2026_007) | 우주항공청 | 제외: 시험 게시물 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-28 | 2027-01-18 | 2027년 상반기 서울 신촌 청년푸드스토어 청년창업가 모집 공고 | 서울특별시 | 제외: 요식업 창업 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128537
+- 2026-12-28 | 2027-01-12 | 2027년 카자흐스탄 알마티 뷰티 전시회(Central Asia Beauty Expo 2027) 한국관 참가기업 모집 공고 | 대한무역투자진흥공사 | 제외: 뷰티 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128536
+- 2026-12-28 | 2027-01-06 | 2027년 대ㆍ중소기업 안전보건 상생협력사업 수정 공고 | 한국산업안전보건공단 | 제외: 안전보건 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128535
+- 2026-12-28 | 2027-01-04 | 2027년 미국 휴스턴 해양플랜트 판로확대 수출컨소시엄(OTC 2027) 한국관 참가기업 모집 공고 | 한국조선해양기자재공업협동조합 | 제외: 조선·해양 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128534
+- 2026-12-28 | 2027-01-11 | 2027년 상반기 해외 현지 쇼룸 세일즈 지원 프로그램 국내 패션브랜드 모집 공고 | 서울특별시 | 제외: 패션 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128533
+- 2026-12-28 | 2027-03-01 | 2026년 창업도시 울산 스타트업 정주지원 플랫폼(STAY-UP) 사업 변경 공고 | 울산창조경제혁신센터 | 제외: 울산 지역 한정 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128532
+- 2026-12-28 | 2027-01-04 | 2027년 독일 디지털헬스케어 전시회(DMEA 2027) 수출컨소시엄 한국관 참가기업 모집 연장 공고 | 대구경북첨단의료산업진흥재단 | 제외: 의료·바이오 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128530
+- 2026-12-28 | 2027-01-06 | 2026년 4차 충남 해양바이오산업 클러스터 플랫폼 구축 사업 수혜기업 모집 공고 | 충남테크노파크 | 제외: 의료·바이오 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128528
+- 2026-12-28 | 2026-12-28 | [충남] 2027년 중국(상하이) 시장개척단 참가기업 추가모집 공고 | 충남경제진흥원 | 제외: 충남 지역 한정 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527
+- 2026-12-28 | 2027-01-06 | [전남광주] 진도군 2027년 진도아리랑 농수산물 택배비 지원사업 신청 공고 | 전남광주통합특별시 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128509
+- 2026-12-28 | 2027-01-06 | [전남광주] 진도군 2027년 포장재 제작 지원사업 신청 공고 | 전남광주통합특별시 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128508
+- 2026-12-28 | 2026-12-28 | [강원] 인제군 2027년 캐나다 진출 지원사업 참가기업 모집 공고 | 강원특별자치도경제진흥원 | 제외: 강원 지역 한정 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128507
+- 2026-12-28 | 2027-01-07 | [전남광주] 여수시 2027년 제28차 세계대표자대회 및 수출상담회 기업 모집 공고 | 전남광주통합특별시 | 제외: 전남광주 지역 한정 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128506
+- 2026-12-28 | 2027-01-07 | 2027년 미국암연구학회(AACR) 연례회의 한국관 참가 기업 모집 공고 | 한국보건산업진흥원 | 제외: 의료·바이오 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128505
+- 2026-12-28 | 2027-01-29 | [울산] 2027년 농어촌육성기금 융자계획 공고 | 울산광역시 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128503
+- 2026-12-28 | 2027-02-12 | [대구] 2027년 농업기술센터 원예작물분야 시범사업 모집 공고 | 대구광역시농업기술센터 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128502
+- 2026-12-28 | 2027-02-12 | [대구] 2027년 농업기술센터 환경농업분야 시범사업 모집 공고 | 대구광역시농업기술센터 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128501
+- 2026-12-28 | 2027-01-20 | 2027년 범부처재생의료기술개발사업 신규지원 대상과제 공고 | 범부처재생의료기술개발사업단 | 제외: 의료·바이오 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128500
+- 2026-12-28 | 2027-02-12 | [대구] 2027년 농업인 온열질환 예방 쿨링키트 시범사업 공고(농업기술센터 농촌자원분야 시범사업) | 대구광역시농업기술센터 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128499
+- 2026-12-28 | 2027-01-10 | [경남] 2027년 태국 방콕 농수산식품 무역사절단 참가 업체 모집 공고 | 경남무역 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128498
+- 2026-12-28 | 2027-01-08 | 2027년 독일 뒤셀도르프 뷰티 전시회 한국관 참가기업 모집 공고 | 대한무역투자진흥공사 | 제외: 뷰티 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128494
+- 2026-12-28 | 2026-12-30 | [서울] 노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고 | 서울특별시 | 제외: 요식업 창업 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128490
+- 2026-12-28 | 2027-01-29 | [제주] 2027년 농업기술보급 시범사업 신청 공고 | 제주특별자치도농업기술원 | 제외: 농수산 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128489
+- 2026-12-28 | 2027-01-08 | [부산] 2027년 마을기업 모집 공고 | 부산광역시 | 제외: 지역 마을기업 대상 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128488
+- 2026-12-28 | 2027-01-22 | 2027년 친환경 냉매사용기기 교체 지원사업 공고 | 한국환경공단 | 제외: 환경 설비 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128487
+- 2026-12-28 | 2026-12-30 | [부산] 2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업 공고 | 부산정보산업진흥원 | 제외: 콘텐츠 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483
+- 2026-12-28 | 2027-01-04 | 2026년 문화기술 활용 콘텐츠고도화ㆍ실증지원 사업(지정ㆍ고도화) 공고(아시아문화기술실증센터 운영기반구축) | 광주정보문화산업진흥원 | 제외: 콘텐츠 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128482
+- 2026-12-28 | 모집 완료시까지 | 2027년 중국 광저우 국제 반려동물 및 수족관용품 전시회 (CIPS) 수출컨소시엄 모집 공고 | 한국펫산업수출협회 | 제외: 펫 산업 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128481
+- 2026-12-28 | 2027-01-06 | 2027년 대ㆍ중소기업 안전보건 상생협력사업(건설업) 공고 | 한국산업안전보건공단 | 제외: 안전보건 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128477
+- 2026-12-28 | 2027-01-06 | 2027년 이집트 카이로 뷰티 전시회(Egy Beauty Africa 2027) 한국관 참가기업 모집 공고 | 대한무역투자진흥공사 | 제외: 뷰티 분야 | https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128475
+- 2026-12-28 | 2026-12-28 | [소담스퀘어 당산] 트렌드 코리아 2027 소상공인 무료 온라인 특강 | 오픈놀 | 제외: 소상공인 교육 행사 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180024
+- 2026-12-28 | 2027-01-13 | 광주청년창업지원센터 입주스타트업(21기) 모집 공고 | 광주테크노파크 | 제외: 광주 지역·예비창업 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025
