@@ -28,3 +28,32 @@
 - 2026-11-24 | 2026-12-04 | KOTRA 산업(패키지)바우처 메뉴판 서비스 등록 안내 | KOTRA | 제외: 수행기관 대상 | https://www.exportvoucher.com/portal/board/boardView?pageNo=1&bbs_id=1&ntt_id=13151
 - 2026-11-24 | 2027-01말 | 지역 핵심 중소·중견기업 4.5조원 공급 | 금융위·신보·기보 | 제외: 1차 수도권 제외 | https://www.fsc.go.kr/no010101/88160
 - 2026-11-24 | 없음 | AI 지원사업 추천 플랫폼 핀톡24 개시 | 금융위·핀테크지원센터 | 제외: 모집 공고 아님 | https://www.fsc.go.kr/no010101/88171
+
+## 2026-12-30
+- 2026-12-30 | 2027-01-03 | 2027년 4YFN 연계 IR 참여기업 모집 | 서울시·서울투자진흥재단 | 지원 후보·업력 충족 〔확인〕 신산업 특례 적용 여부(창업 7년 미만, 서울 소재 AI·딥테크) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128539
+- 2026-12-30 | 2027-01-08 | 2027년 수출지원기반활용사업 참여기업 모집(산업부 산업(패키지)바우처) | 산업통상부·KOTRA | 지원 후보(12-21 등록, 업종·자격 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128485
+- 2026-12-30 | 2027-01-15 | 2027년 1차 수출지원기반활용사업 참여기업 모집(중기부 수출성장패키지) | 중기부·중진공 | 지원 후보(업력 요건 미기재) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128582
+- 2026-12-30 | 2027-01-15 | 2027년 글로벌 강소기업 1,000+ 프로젝트 참여기업 모집 | 중기부·중진공 | 지원 후보(2026년 수출실적 10만 불 이상 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128583
+- 2026-12-30 | 2027-01-15 | 2027년 K-수출스타 500 참여기업 모집 | 산업통상부·KOTRA | 지원 후보(수출 규모 요건 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128581
+- 2026-12-30 | 2027-01-21 | 2027년 청년 AI 첫 일자리 경력지원 사업 참여기업 모집 | 고용노동부·한국산업인력공단 | 지원 후보(기업규모 요건 〔확인〕) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128580
+- 2026-12-30 | 2027-02-03 12:00 | KAIN 싱가포르 AI 프로젝트 수행기업 사무공간 시범지원 모집 | NIPA | 지원 후보(현지 AI 프로젝트 계약서 필요) | https://www.nipa.kr/home/2-2/17066
+- 2026-12-30 | 〔확인〕 | 2027년도 개방협력형기술개발사업 R&D 상반기 시행계획 공고 | 중기부 | 지원 후보(상세 〔확인〕) | https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310
+- 2026-12-30 | 〔확인〕 | 2027년 데이터바우처 및 AX원스톱바우처(데이터 분야) 공급기업 모집 공고 | 한국데이터산업진흥원 | 지원 후보(상세 〔확인〕) | https://www.kdata.or.kr/kr/board/notice_01/boardList.do
+- 2026-12-30 | 추후 공지 | 2027년 중소기업 기술개발 지원사업 통합 공고 | 중기부·TIPA | 참고(통합공고, 개별 공고 대기) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128517
+- 2026-12-30 | 추후 공지 | 2027년 산업기술혁신사업 통합 시행계획 공고 | 산업통상부 | 참고(통합공고, 개별 공고 대기) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128515
+- 2026-12-30 | 추후 공지 | 2027년 중앙부처 및 지방정부 창업지원사업 통합 공고 | 창업진흥원 | 참고(통합공고, 개별 공고 대기) | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128529
+- 2026-12-30 | 2027-01-15 | 2027년 수출지원기반활용사업 참여기업 모집(산업부 글로벌 수출스타) | 산업통상부·KOTRA | 제외: 중견·예비중견 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128558
+- 2026-12-30 | 2026-12-30 18:00 | 제1회 한-요르단 기술융합포럼(UJTCF 2027) 한국 스타트업 참가 공모 | 한국생산성본부 | 제외: 산업자동화·사이버보안·그린에너지 분야 한정 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180027
+- 2026-12-30 | 2026-12-31 | 2026 벤처브릿지 오픈이노베이션 2회차 참가 기업 모집 | 알파브라더스 | 제외: 아산시 소재·이전 요건 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023
+- 2026-12-30 | 2027-01-13 | 2026년 강원연구개발특구육성(R&D)사업 강원 특구 배치 프로그램 2기 | 강원창조경제혁신센터 | 제외: 강원 특구 대상 | https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180028
+- 2026-12-30 | 2027-01-11 | 2027년 1차 한국도로공사 중소기업 기술개발 지원사업 | 국토교통부·한국도로공사 | 제외: 도로 분야 지정과제 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128516
+- 2026-12-30 | 2027-01-18 | 2027년 중소기업 스마트서비스 지원 사업 주관기관 모집 | 중기부·중진공 | 제외: 주관기관 대상 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128585
+- 2026-12-30 | 2027-01-25 15:00 | 2027년도 AI컴퓨팅자원 운영기관 모집 공고 | NIPA | 제외: 운영기관 대상 | https://www.nipa.kr/home/2-2/17056
+- 2026-12-30 | 2027-01-29 15:00 | 2027 가상융합산업허브 입주기업 모집(1차) | NIPA | 제외: 가상융합 분야 | https://www.nipa.kr/home/2-2/17067
+- 2026-12-30 | 〔확인〕 | 인천혁신모펀드 제6호 4차 출자사업(일반출자) 공고 | 인천테크노파크 | 제외: 운용사 대상 | https://www.itp.or.kr/intro.asp?tmid=13
+- 2026-12-30 | 2027-01-19 | 2027년 1차 수성알파시티 기업 전용 5G 통신망 서비스 지원 | 대구테크노파크 | 제외: 대구 지역 한정 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128523
+- 2026-12-30 | 2027-02-22 | 2026년 3차 AI 기반 분산에너지 특화지역 지원 사업 | 기후에너지환경부·한국에너지공단 | 제외: 에너지 분야 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128540
+- 2026-12-30 | 2027-01-28 | 2027년 AI 기반 항만 안전관리 플랫폼 개발 신규과제 | 해양수산부·KIMST | 제외: 항만 분야 지정과제 | https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/view.do?pblancId=PBLN_000000000128559
+- 2026-12-30 | 2027-01-22 | AI 기반 임도 설계·바이오 데이터 등 산림청 2027년도 신규과제 | 산림청·한국임업진흥원 | 제외: 산림 분야 | https://www.iris.go.kr/contents/retrieveBsnsAncmBtinSituListView.do
+- 2026-12-30 | 2027-01-27 | 포스트새싹 취업지원 사업 모집공고 | 서울경제진흥원 | 제외: 채용 연계 사업 | https://www.sba.seoul.kr/Pages/BusinessApply/OngoingList.aspx
+- 2026-12-30 | 없음 | 금융권 혁신금융서비스 개발에 블록체인 활용 허용 | 금융위 | 제외: 모집 공고 아님(STO 참고) | https://www.fsc.go.kr/no010101/88484
